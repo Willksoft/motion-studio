@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "motion-studio": { "command": "${LOCALAPPDATA}/Programs/Motion Studio/motion-studio-mcp.exe", "args": [] }
+  }
+}

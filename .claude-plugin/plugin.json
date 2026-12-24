@@ -1,0 +1,10 @@
+{
+  "name": "motion-studio",
+  "version": "0.9.1",
+  "description": "Motion graphics editables para CapCut y Claude.",
+  "author": { "name": "Willksoft" },
+  "homepage": "https://motionstudio.willksoft.dev",
+  "repository": "https://github.com/Willksoft/motion-studio",
+  "license": "MIT",
+  "keywords": ["capcut", "motion-graphics", "video", "windows"]
+}
