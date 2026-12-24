@@ -64,7 +64,7 @@ irm https://motionstudio.willksoft.dev/instalar.ps1 | iex
 
 ## Gratis y Pro
 
-La versión gratis trae 74 elementos. Pro incluye los 873, las plantillas y los videos a medida: $9.99 al mes o $49 una sola vez, en 2 computadoras. [Ver precios](https://motionstudio.willksoft.dev/#precios)
+La versión gratis trae 74 elementos. Pro incluye los 872, las plantillas y los videos a medida: $9.99 al mes o $49 una sola vez, en 2 computadoras. [Ver precios](https://motionstudio.willksoft.dev/#precios)
 
 ## Pasos para Claude
 
@@ -78,7 +78,7 @@ Si alguien te pasó este enlace para instalar Motion Studio:
 <!-- colecciones: lo escribe readme.py -->
 ## Muestras
 
-86 de los 873 elementos. Se pueden cambiar los textos, los colores, las fotos y los tiempos.
+86 de los 872 elementos. Se pueden cambiar los textos, los colores, las fotos y los tiempos.
 
 ### Textos
 
@@ -168,7 +168,7 @@ Si alguien te pasó este enlace para instalar Motion Studio:
 
 ## English
 
-Claude connector for Motion Studio, a Windows app that builds editable motion graphics in CapCut desktop. Paste `Install Motion Studio from https://github.com/Willksoft/motion-studio` into Claude Code, or run the PowerShell line above. The free version includes 74 elements; [Pro](https://motionstudio.willksoft.dev/#precios) unlocks all 873. The app interface is in Spanish.
+Claude connector for Motion Studio, a Windows app that builds editable motion graphics in CapCut desktop. Paste `Install Motion Studio from https://github.com/Willksoft/motion-studio` into Claude Code, or run the PowerShell line above. The free version includes 74 elements; [Pro](https://motionstudio.willksoft.dev/#precios) unlocks all 872. The app interface is in Spanish.
 
 ## Licencia
 
