@@ -58,6 +58,7 @@ irm https://motionstudio.willksoft.dev/instalar.ps1 | iex
 - [Instalar y empezar](docs/instalar.md)
 - [Tutoriales](docs/tutoriales.md)
 - [Usarlo con Claude](docs/claude.md)
+- [Todo lo que hace con Claude](https://motionstudio.willksoft.dev/claude)
 - [Referencias para la IA](docs/referencias.md): los videos cuadro a cuadro y las miniaturas con su nombre
 - [Preguntas y problemas](docs/problemas.md)
 
