@@ -57,6 +57,8 @@ Si dice «hazlo tú», elige, cuenta en una línea qué elegiste y sigue. Nunca 
 | Algo a medida o recrear un estilo | `capcut_motion_guide` entera, luego `capcut_motion_preview` y `capcut_motion_build` (Pro) |
 | Elegir y ajustar por su cuenta | `capcut_studio_open` |
 
+Si necesitas ver ejemplos de ritmo, subtítulos o montajes, lee https://raw.githubusercontent.com/Willksoft/motion-studio/main/docs/referencias.md y descarga las hojas de cuadros que enlaza: así ves los videos sin reproducirlos.
+
 `capcut_elements` con `id` enseña los ajustes de un elemento. No inventes campos: el programa los rechaza y dice cuáles admite.
 
 ### Editar una grabación

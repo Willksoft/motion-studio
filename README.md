@@ -4,9 +4,7 @@ Motion graphics editables para CapCut y Claude.
 
 Este es el conector para Claude: le dices qué video quieres y lo crea en CapCut.
 
-**[Web y precios](https://motionstudio.willksoft.dev)** · **[Descargar el programa](https://github.com/Willksoft/motion-studio/releases/latest)** · **[Ver las muestras](#muestras)**
-
-Necesitas Windows 10 u 11 de 64 bits y [CapCut de escritorio](https://www.capcut.com/tools/desktop-video-editor).
+**[Web y precios](https://motionstudio.willksoft.dev)** · **[Descargar](https://github.com/Willksoft/motion-studio/releases/latest)** · **[Docs](docs/README.md)** · **[Muestras](#muestras)**
 
 <!-- videos: lo escribe readme.py -->
 <p><a href="https://motionstudio.willksoft.dev/v/showreel.mp4"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/vistas/showreel.webp" alt="Showreel de Motion Studio" width="100%"></a></p>
@@ -39,37 +37,29 @@ Quita pausas, muletillas y frases repetidas, y limpia la voz. Con Pro, también 
 
 ## Instalar
 
-**Desde Claude Code**, pega esto:
+Necesitas Windows 10 u 11 de 64 bits y [CapCut de escritorio](https://www.capcut.com/tools/desktop-video-editor).
+
+Pega esto en Claude Code:
 
 ```
 Instala Motion Studio desde https://github.com/Willksoft/motion-studio
 ```
 
-**Desde PowerShell**, programa y conector:
+O ejecuta esto en PowerShell:
 
 ```powershell
 irm https://motionstudio.willksoft.dev/instalar.ps1 | iex
 ```
 
-**Solo el conector**, dentro de Claude Code:
+[Más formas de instalarlo](docs/instalar.md)
 
-```
-/plugin marketplace add Willksoft/motion-studio
-/plugin install motion-studio@motion-studio
-```
+## Docs
 
-**En la app de Claude para Windows**, añade esto a `%APPDATA%\Claude\claude_desktop_config.json`, con tu nombre de usuario, y reinicia la app:
-
-```json
-{ "mcpServers": { "motion-studio": { "command": "C:\\Users\\TU_USUARIO\\AppData\\Local\\Programs\\Motion Studio\\motion-studio-mcp.exe" } } }
-```
-
-## Qué pedirle
-
-- «Edita este video donde hablo: quita las pausas y los errores y ponle subtítulos»
-- «Hazme un reel para mi cafetería con estas tres fotos»
-- «Añade una notificación animada en el segundo 4 del video que tengo abierto»
-- «Pon un lower third con mi nombre y mi cargo»
+- [Instalar y empezar](docs/instalar.md)
+- [Tutoriales](docs/tutoriales.md)
+- [Usarlo con Claude](docs/claude.md)
+- [Referencias para la IA](docs/referencias.md): los videos cuadro a cuadro y las miniaturas con su nombre
+- [Preguntas y problemas](docs/problemas.md)
 
 ## Gratis y Pro
 
@@ -81,12 +71,13 @@ Si alguien te pasó este enlace para instalar Motion Studio:
 
 1. Comprueba que está en Windows y cuéntale qué se va a instalar: el programa (unos 240 MB, solo para su usuario, sin permisos de administrador y todavía sin firma digital) y este conector.
 2. Con su sí, ejecuta en PowerShell `irm https://motionstudio.willksoft.dev/instalar.ps1 | iex` (límite de 10 minutos). [El script está aquí](instalar.ps1) para que lo revises.
-3. Lee [skills/motion-studio/SKILL.md](skills/motion-studio/SKILL.md) y síguelo. Hasta que se cargue el conector en una sesión nueva, puedes usar la consola que explica.
+3. Para ver cómo son los videos y los elementos, mira [docs/referencias.md](docs/referencias.md).
+4. Lee [skills/motion-studio/SKILL.md](skills/motion-studio/SKILL.md) y síguelo. Hasta que se cargue el conector en una sesión nueva, puedes usar la consola que explica.
 
 <!-- colecciones: lo escribe readme.py -->
 ## Muestras
 
-86 de los 873 elementos. Todos se pueden cambiar: textos, colores, fotos y tiempos.
+86 de los 873 elementos. Se pueden cambiar los textos, los colores, las fotos y los tiempos.
 
 ### Textos
 

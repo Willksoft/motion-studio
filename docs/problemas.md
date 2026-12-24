@@ -1,0 +1,49 @@
+[Docs](README.md)
+
+# Preguntas y problemas
+
+## Windows muestra un aviso al instalar
+
+El instalador todavía no tiene firma digital, así que Windows no reconoce al autor. Descárgalo solo desde [este repositorio](https://github.com/Willksoft/motion-studio/releases/latest) o desde [la web](https://motionstudio.willksoft.dev).
+
+Para comprobar que es el original, ejecuta esto en PowerShell desde la carpeta donde lo descargaste y compara el resultado con el SHA-256 de la página de descarga:
+
+```powershell
+Get-FileHash .\Motion-Studio-Instalador.exe
+```
+
+Si coincide y decides instalarlo, pulsa **Más información** y luego **Ejecutar de todas formas**.
+
+## CapCut se cierra solo
+
+Es normal al añadir un elemento: se cierra y se abre en unos 20 segundos para cargarlo. No toques el ratón mientras tanto.
+
+## No puedo editar una capa
+
+Los textos, las fotos y los movimientos son editables. Algunos efectos, como el cristal, entran como imagen o video. Para cambiarlos, ajústalos en Motion Studio y añádelos otra vez.
+
+## La clave no funciona
+
+- Cópiala completa, tal como llegó en el correo. Empieza por `MOTION-`.
+- Si dice que ya está en 2 computadoras, quita una.
+- Hace falta internet para activarla.
+
+## Cambié de computadora
+
+En la anterior, pulsa **Pro** y luego **Quitar de esta computadora**. Si ya no la tienes, libérala desde [Mi compra](https://motionstudio.willksoft.dev/cuenta).
+
+## ¿Funciona sin internet?
+
+Sí. Pro funciona hasta 14 días sin conexión; después necesita comprobar la licencia.
+
+## ¿Qué pasa si cancelo?
+
+Vuelves a la versión gratis y conservas los videos que ya hiciste. Puedes cancelar desde [Mi compra](https://motionstudio.willksoft.dev/cuenta).
+
+## ¿Funciona en Mac o en el celular?
+
+Por ahora, solo en Windows.
+
+## Otra cosa
+
+Escribe a contacto@willksoft.dev.
