@@ -49,7 +49,7 @@ La versión gratis trae 74 elementos. Pro incluye los 873, las plantillas y los 
 
 Si alguien te pasó este enlace para instalar Motion Studio:
 
-1. Comprueba que está en Windows y cuéntale qué se va a instalar: el programa (unos 233 MB, solo para su usuario, sin permisos de administrador y todavía sin firma digital) y este conector.
+1. Comprueba que está en Windows y cuéntale qué se va a instalar: el programa (unos 239 MB, solo para su usuario, sin permisos de administrador y todavía sin firma digital) y este conector.
 2. Con su sí, ejecuta en PowerShell `irm https://motionstudio.willksoft.dev/instalar.ps1 | iex` (límite de 10 minutos). [El script está aquí](instalar.ps1) para que lo revises.
 3. Lee [skills/motion-studio/SKILL.md](skills/motion-studio/SKILL.md) y síguelo. Hasta que se cargue el conector en una sesión nueva, puedes usar la consola que explica.
 
