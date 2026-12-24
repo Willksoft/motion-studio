@@ -29,7 +29,8 @@ Llama a `motion_studio_status`.
 ```powershell
 $m = "$env:LOCALAPPDATA\Programs\Motion Studio\motion-studio-mcp.exe"
 & $m estado
-& $m activar MOTION-XXXX
+& $m activar CORREO          # manda el código
+& $m activar CORREO CÓDIGO   # activa Pro
 '{"action":"elements","query":"precio"}' | & $m accion
 ```
 
@@ -79,7 +80,7 @@ Si necesitas ver ejemplos de ritmo, subtítulos o montajes, lee https://raw.gith
 
 - Gratis trae 74 elementos. `solo_en_pro` marca los que necesitan Pro.
 - Si pide algo de Pro y no lo tiene, dilo una vez, ofrece lo más parecido que sea gratis y da el enlace: https://motionstudio.willksoft.dev/#precios ($9.99 al mes o $49 una sola vez). No insistas ni compres por la persona.
-- Con su clave (`MOTION-…`), llama a `motion_studio_activate`. No repitas la clave en tus respuestas ni la guardes en archivos.
+- Si ya compró, llama a `motion_studio_activate` con `email` (el correo de su compra). Le llega un código de 6 números: pídeselo y repite con `email` y `code`. No busques el código en su correo. También sirve su clave en `key` (`MOTION-…`). No repitas la clave ni el código en tus respuestas ni los guardes en archivos.
 
 ## Reglas
 

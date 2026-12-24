@@ -47,11 +47,12 @@ Si el archivo ya tiene otros conectores, agrega `motion-studio` dentro de `mcpSe
 
 ## Activar Pro
 
-1. Compra Pro en [la web](https://motionstudio.willksoft.dev/#precios). La clave te llega por correo.
-2. En el programa, pulsa **Activar Pro**, arriba a la derecha.
-3. Pega la clave completa, que empieza por `MOTION-`, y pulsa **Activar**.
+1. En el programa, pulsa **Activar Pro**, arriba a la derecha, y luego **Comprar Pro**. Pagas en el navegador.
+2. Al terminar, pulsa **Activar Motion Studio** en la página de gracias. El programa se activa solo.
 
-La clave vale para 2 computadoras.
+En otra computadora, o si ya compraste: pulsa **Activar Pro**, escribe el correo de tu compra y pon el código de 6 números que te llega.
+
+Pro vale para 2 computadoras.
 
 ## Qué trae la versión gratis
 

@@ -22,11 +22,12 @@ Es normal al añadir un elemento: se cierra y se abre en unos 20 segundos para c
 
 Los textos, las fotos y los movimientos son editables. Algunos efectos, como el cristal, entran como imagen o video. Para cambiarlos, ajústalos en Motion Studio y añádelos otra vez.
 
-## La clave no funciona
+## No puedo activar Pro
 
-- Cópiala completa, tal como llegó en el correo. Empieza por `MOTION-`.
+- Usa el mismo correo de la compra y mira en correo no deseado. El código vale 10 minutos.
 - Si dice que ya está en 2 computadoras, quita una.
-- Hace falta internet para activarla.
+- Hace falta internet para activarlo.
+- Si no llega el código, pulsa **Tengo una clave** y pega la que viene en [tu compra](https://motionstudio.willksoft.dev/cuenta). Empieza por `MOTION-`.
 
 ## Cambié de computadora
 
