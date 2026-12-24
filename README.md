@@ -4,9 +4,38 @@ Motion graphics editables para CapCut y Claude.
 
 Este es el conector para Claude: le dices qué video quieres y lo crea en CapCut.
 
-**[Web y precios](https://motionstudio.willksoft.dev)** · **[Descargar el programa](https://github.com/Willksoft/motion-studio/releases/latest)**
+**[Web y precios](https://motionstudio.willksoft.dev)** · **[Descargar el programa](https://github.com/Willksoft/motion-studio/releases/latest)** · **[Ver las muestras](#muestras)**
 
 Necesitas Windows 10 u 11 de 64 bits y [CapCut de escritorio](https://www.capcut.com/tools/desktop-video-editor).
+
+<!-- videos: lo escribe readme.py -->
+<p><a href="https://motionstudio.willksoft.dev/v/showreel.mp4"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/vistas/showreel.webp" alt="Showreel de Motion Studio" width="100%"></a></p>
+
+Pulsa cualquier video para verlo completo. El de arriba tiene música.
+
+### Así es por dentro
+
+<p><a href="https://motionstudio.willksoft.dev/v/recorrido.mp4"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/vistas/recorrido.webp" alt="Recorrido por los módulos del programa" width="100%"></a></p>
+
+### Aprende en un minuto
+
+<table>
+<tr><td align="center"><a href="https://motionstudio.willksoft.dev/v/tutorial1.mp4"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/vistas/tutorial1.webp" alt="Tu primer texto animado" width="420"></a><br>Tu primer texto animado</td><td align="center"><a href="https://motionstudio.willksoft.dev/v/tutorial2.mp4"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/vistas/tutorial2.webp" alt="Un carrusel con tus fotos" width="420"></a><br>Un carrusel con tus fotos</td></tr>
+</table>
+
+### Edita tus grabaciones con Claude
+
+<p><a href="https://motionstudio.willksoft.dev/v/edicion.mp4"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/vistas/edicion.webp" alt="Una grabación de 33 segundos queda en 14" width="100%"></a></p>
+
+Quita pausas, muletillas y frases repetidas, y limpia la voz. Con Pro, también pone subtítulos de reel y animaciones.
+
+### Montajes
+
+<table>
+<tr><td align="center"><a href="https://motionstudio.willksoft.dev/v/autos.mp4"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/vistas/autos.webp" alt="Rampas de velocidad" width="260"></a><br>Rampas de velocidad</td><td align="center"><a href="https://motionstudio.willksoft.dev/v/cuadricula.mp4"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/vistas/cuadricula.webp" alt="Montaje en cuadrícula" width="260"></a><br>Montaje en cuadrícula</td><td align="center"><a href="https://motionstudio.willksoft.dev/v/subtitulos.mp4"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/vistas/subtitulos.webp" alt="Subtítulos de reel" width="260"></a><br>Subtítulos de reel</td></tr>
+</table>
+
+<!-- fin videos -->
 
 ## Instalar
 
@@ -50,9 +79,100 @@ La versión gratis trae 74 elementos. Pro incluye los 873, las plantillas y los 
 
 Si alguien te pasó este enlace para instalar Motion Studio:
 
-1. Comprueba que está en Windows y cuéntale qué se va a instalar: el programa (unos 239 MB, solo para su usuario, sin permisos de administrador y todavía sin firma digital) y este conector.
+1. Comprueba que está en Windows y cuéntale qué se va a instalar: el programa (unos 240 MB, solo para su usuario, sin permisos de administrador y todavía sin firma digital) y este conector.
 2. Con su sí, ejecuta en PowerShell `irm https://motionstudio.willksoft.dev/instalar.ps1 | iex` (límite de 10 minutos). [El script está aquí](instalar.ps1) para que lo revises.
 3. Lee [skills/motion-studio/SKILL.md](skills/motion-studio/SKILL.md) y síguelo. Hasta que se cargue el conector en una sesión nueva, puedes usar la consola que explica.
+
+<!-- colecciones: lo escribe readme.py -->
+## Muestras
+
+86 de los 873 elementos. Todos se pueden cambiar: textos, colores, fotos y tiempos.
+
+### Textos
+
+<table>
+<tr><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/minimal.webp" alt="Minimal" width="210"><br>Minimal</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/innova.webp" alt="Innovador" width="210"><br>Innovador</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/k_enfoca.webp" alt="Aparece desde el desenfoque" width="210"><br>Aparece desde el desenfoque</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/tx_circulo.webp" alt="En círculo" width="210"><br>En círculo</td></tr>
+<tr><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/tx_n142.webp" alt="Mezcla 142" width="210"><br>Mezcla 142</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/oro.webp" alt="Oro puro" width="210"><br>Oro puro</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/foto_texto.webp" alt="Foto dentro del texto" width="210"><br>Foto dentro del texto</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/movimiento.webp" alt="Movimiento" width="210"><br>Movimiento</td></tr>
+</table>
+
+### Subtítulos
+
+<table>
+<tr><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/su_mezcla.webp" alt="Palabra pequeña y frase gigante" width="210"><br>Palabra pequeña y frase gigante</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/su_firma.webp" alt="Firma sobre la palabra" width="210"><br>Firma sobre la palabra</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/su_impacto.webp" alt="Golpe a pantalla completa" width="210"><br>Golpe a pantalla completa</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/su_marcador.webp" alt="Palabra marcada" width="210"><br>Palabra marcada</td></tr>
+<tr><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/su_apilada.webp" alt="Bloque apilado" width="210"><br>Bloque apilado</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/su_tiras.webp" alt="Tiras de papel" width="210"><br>Tiras de papel</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/su_letras.webp" alt="Letras que rebotan" width="210"><br>Letras que rebotan</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/su_cursiva.webp" alt="Fina y cursiva" width="210"><br>Fina y cursiva</td></tr>
+</table>
+
+### Carruseles
+
+<table>
+<tr><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/carrusel3d.webp" alt="Carrusel 3D" width="210"><br>Carrusel 3D</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/ca_ruleta.webp" alt="Ruleta" width="210"><br>Ruleta</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/ca_abanico.webp" alt="Mano de cartas" width="210"><br>Mano de cartas</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/ca_anillo.webp" alt="Anillo 3D" width="210"><br>Anillo 3D</td></tr>
+<tr><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/ca_pila.webp" alt="Pila en profundidad" width="210"><br>Pila en profundidad</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/polaroid.webp" alt="Polaroid" width="210"><br>Polaroid</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/pila.webp" alt="Pila que se reparte" width="210"><br>Pila que se reparte</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/desliza.webp" alt="Deslizar con el dedo" width="210"><br>Deslizar con el dedo</td></tr>
+</table>
+
+### Interfaces
+
+<table>
+<tr><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/precio.webp" alt="Tarjeta de precio" width="210"><br>Tarjeta de precio</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/neon3.webp" alt="Tarjetas de neón" width="210"><br>Tarjetas de neón</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/u_bento.webp" alt="Panel de tarjetas (bento)" width="210"><br>Panel de tarjetas (bento)</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/rc_compara.webp" alt="Antes contra ahora" width="210"><br>Antes contra ahora</td></tr>
+<tr><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/bt_cristal.webp" alt="Cristal de color" width="210"><br>Cristal de color</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/g_carpeta.webp" alt="Carpeta de cristal" width="210"><br>Carpeta de cristal</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/interruptor.webp" alt="Interruptor" width="210"><br>Interruptor</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/antes.webp" alt="Antes y después" width="210"><br>Antes y después</td></tr>
+</table>
+
+### Cristal
+
+<table>
+<tr><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/g_boton.webp" alt="Botón de cristal" width="210"><br>Botón de cristal</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/g_interruptor.webp" alt="Interruptor de cristal" width="210"><br>Interruptor de cristal</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/g_clima.webp" alt="Reloj y clima" width="210"><br>Reloj y clima</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/g_volumen.webp" alt="Control deslizante" width="210"><br>Control deslizante</td></tr>
+<tr><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/bd_aviso.webp" alt="Aviso de cristal" width="210"><br>Aviso de cristal</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/o_cristal.webp" alt="Orbe de asistente" width="210"><br>Orbe de asistente</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/o_cara.webp" alt="Orbe con ojos" width="210"><br>Orbe con ojos</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/o_voz.webp" alt="Orbe que escucha" width="210"><br>Orbe que escucha</td></tr>
+</table>
+
+### Datos
+
+<table>
+<tr><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/contador.webp" alt="Contador" width="210"><br>Contador</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/dona.webp" alt="Anillo de porcentaje" width="210"><br>Anillo de porcentaje</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/l_barras.webp" alt="Panel de luz con barras" width="210"><br>Panel de luz con barras</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/l_rejilla.webp" alt="Días que se encienden" width="210"><br>Días que se encienden</td></tr>
+<tr><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/l_doble.webp" alt="Tarjeta doble de resultados" width="210"><br>Tarjeta doble de resultados</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/is_bolsa.webp" alt="Acción que sube" width="210"><br>Acción que sube</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/is_clima.webp" alt="Sol por horas" width="210"><br>Sol por horas</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/cl_rango.webp" alt="Elegir fechas" width="210"><br>Elegir fechas</td></tr>
+</table>
+
+### Mapas
+
+<table>
+<tr><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/mp_ruta.webp" alt="Ruta hasta tu casa" width="210"><br>Ruta hasta tu casa</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/mp_pin.webp" alt="Aquí estamos" width="210"><br>Aquí estamos</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/mp_3d.webp" alt="Ciudad en perspectiva" width="210"><br>Ciudad en perspectiva</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/mp_mundo.webp" alt="Conexiones por el mundo" width="210"><br>Conexiones por el mundo</td></tr>
+<tr><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/mp_sedes.webp" alt="Dónde estamos" width="210"><br>Dónde estamos</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/mp_globo.webp" alt="Globo que gira" width="210"><br>Globo que gira</td></tr>
+</table>
+
+### Fondos
+
+<table>
+<tr><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/dg_11.webp" alt="11 Mango" width="210"><br>11 Mango</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/dg_21.webp" alt="21 Granada" width="210"><br>21 Granada</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/dg_41.webp" alt="41 Patriota" width="210"><br>41 Patriota</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/dg_51.webp" alt="51 Turquesa" width="210"><br>51 Turquesa</td></tr>
+<tr><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/fu_colina.webp" alt="Colina de luz" width="210"><br>Colina de luz</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/fu_anillo.webp" alt="Arco encendido" width="210"><br>Arco encendido</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/f_flechas.webp" alt="Pliegues en flecha" width="210"><br>Pliegues en flecha</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/aurora.webp" alt="Aurora" width="210"><br>Aurora</td></tr>
+</table>
+
+### Transiciones
+
+<table>
+<tr><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/tr_fuga.webp" alt="Fuga de luz" width="210"><br>Fuga de luz</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/tr_panal.webp" alt="Panal" width="210"><br>Panal</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/tr_cuad_espiral.webp" alt="Cuadrícula en espiral" width="210"><br>Cuadrícula en espiral</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/tr_cuad_franjas.webp" alt="Franjas verticales" width="210"><br>Franjas verticales</td></tr>
+<tr><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/t_logo.webp" alt="Con tu logo o icono" width="210"><br>Con tu logo o icono</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/t_circulo.webp" alt="Círculo" width="210"><br>Círculo</td></tr>
+</table>
+
+### Montajes
+
+<table>
+<tr><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/m_ramp.webp" alt="Speed ramp de autos" width="210"><br>Speed ramp de autos</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/m_zoom.webp" alt="Speed ramp con zoom" width="210"><br>Speed ramp con zoom</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/m_viaje.webp" alt="Recap de viaje" width="210"><br>Recap de viaje</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/m_negocio.webp" alt="Tu negocio en movimiento" width="210"><br>Tu negocio en movimiento</td></tr>
+<tr><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/m_latigo.webp" alt="Speed ramp con barridos" width="210"><br>Speed ramp con barridos</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/m_giro.webp" alt="Speed ramp con giros" width="210"><br>Speed ramp con giros</td></tr>
+</table>
+
+### Logos
+
+<table>
+<tr><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/l_dibuja.webp" alt="Se dibuja y destella" width="210"><br>Se dibuja y destella</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/l_rebota.webp" alt="Cae y bota" width="210"><br>Cae y bota</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/l_lado.webp" alt="Logo y nombre al lado" width="210"><br>Logo y nombre al lado</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/l_neon.webp" alt="Se enciende en neón" width="210"><br>Se enciende en neón</td></tr>
+<tr><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/l_malla.webp" alt="Ficha de color" width="210"><br>Ficha de color</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/l_3d.webp" alt="Logo macizo 3D" width="210"><br>Logo macizo 3D</td></tr>
+</table>
+
+### Flyers
+
+<table>
+<tr><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/fl_concierto.webp" alt="Concierto de noche" width="210"><br>Concierto de noche</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/fl_oferta.webp" alt="Oferta con número gigante" width="210"><br>Oferta con número gigante</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/fl_comida.webp" alt="Plato del día" width="210"><br>Plato del día</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/fl_casa.webp" alt="Casa en venta" width="210"><br>Casa en venta</td></tr>
+<tr><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/fl_editorial.webp" alt="Portada de revista" width="210"><br>Portada de revista</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/fl_gym.webp" alt="Gimnasio con fuerza" width="210"><br>Gimnasio con fuerza</td></tr>
+</table>
+
+<!-- fin colecciones -->
 
 ## English
 
@@ -60,4 +180,4 @@ Claude connector for Motion Studio, a Windows app that builds editable motion gr
 
 ## Licencia
 
-El contenido de este repositorio es [MIT](LICENSE). El programa Motion Studio, sus elementos y sus plantillas no lo son: se rigen por sus [términos](https://motionstudio.willksoft.dev/terminos).
+El contenido de este repositorio es [MIT](LICENSE). El programa Motion Studio, sus elementos y sus plantillas no lo son: se rigen por sus [términos](https://motionstudio.willksoft.dev/terminos). Los videos y las muestras tampoco: solo se pueden usar para hablar de Motion Studio.
