@@ -66,7 +66,7 @@ Siete tomas de temas distintos. En cada corte la pantalla se divide en 3 × 3 y 
 
 ### Showreel
 
-76 s, horizontal 16:9, con música a 120 pulsos por minuto. [Video](https://motionstudio.willksoft.dev/v/showreel.mp4)
+92 s, horizontal 16:9, con música a 120 pulsos por minuto. [Video](https://motionstudio.willksoft.dev/v/showreel.mp4)
 
 ![Cuadros del showreel](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/hojas/showreel.jpg)
 
@@ -75,8 +75,9 @@ Ráfaga de elementos con los cortes al pulso de la música y un rótulo pequeño
 - **0 a 4 s:** arranque sin rótulo, con lo más vistoso.
 - **4 a 50 s:** colecciones, en este orden: textos, fondos, interfaces, islas y mapas, cristal, carruseles, transiciones, subtítulos y datos.
 - **50 a 66 s:** el programa y CapCut en uso, con acercamientos a lo que se toca.
-- **66 a 72 s:** un muro con todos los elementos que se aleja y se oscurece.
-- **72 a 76 s:** frase de cierre y logo.
+- **66 a 82 s:** se le pide a Claude una edición y un reel. Se ve la caja donde se escribe, la grabación con lo que se quita en rojo, el resultado con subtítulos y tres tomas verticales de una cafetería.
+- **82 a 88 s:** un muro con todos los elementos que se aleja y se oscurece.
+- **88 a 92 s:** frase de cierre y logo.
 
 ### Recorrido por el programa
 
