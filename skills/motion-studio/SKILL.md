@@ -1,6 +1,6 @@
 ---
 name: motion-studio
-description: Crea motion graphics editables en CapCut de escritorio (Windows) con Motion Studio - textos animados, anuncios, reels, intros, subtítulos, lower thirds, carruseles, notificaciones, mapas, fondos, transiciones y plantillas. Úsala cuando pidan un video, animación, anuncio o elemento animado para CapCut, cuando quieran instalar, activar o revisar Motion Studio, o cuando peguen el enlace de su repositorio. Creates editable motion graphics in CapCut desktop for Windows.
+description: Crea motion graphics editables en CapCut de escritorio (Windows) con Motion Studio - textos animados, anuncios, reels, intros, subtítulos, lower thirds, carruseles, notificaciones, mapas, fondos, transiciones y plantillas. Úsala cuando pidan un video, animación, anuncio o elemento animado para CapCut, editar una grabación hablada (quitar pausas, muletillas y errores, poner subtítulos), cuando quieran instalar, activar o revisar Motion Studio, o cuando peguen el enlace de su repositorio. Creates editable motion graphics in CapCut desktop for Windows.
 ---
 
 # Motion Studio
@@ -51,12 +51,20 @@ Si dice «hazlo tú», elige, cuenta en una línea qué elegiste y sigue. Nunca 
 | Quiere | Herramientas |
 |---|---|
 | Un elemento en el video que ya tiene abierto | `capcut_elements` (con `sheet: true` para elegir por la vista) → `capcut_element_preview` → `capcut_element_add` |
+| Editar un video donde alguien habla (quitar pausas y errores, subtítulos, animaciones) | `capcut_edit_recording`: `plan` → corregir → `preview` → `build` |
 | Un video corto hecho con la biblioteca | `capcut_elements_mix` |
 | Una plantilla de marca | `capcut_motion_template` (Pro) |
 | Algo a medida o recrear un estilo | `capcut_motion_guide` entera, luego `capcut_motion_preview` y `capcut_motion_build` (Pro) |
 | Elegir y ajustar por su cuenta | `capcut_studio_open` |
 
 `capcut_elements` con `id` enseña los ajustes de un elemento. No inventes campos: el programa los rechaza y dice cuáles admite.
+
+### Editar una grabación
+
+1. Pide la ruta del video. Llama a `capcut_edit_recording` con `mode: "plan"`. Si pide bajar el transcriptor (unos 200 MB, una sola vez; el audio no sale de la PC), consigue el sí y repite con `descargar: true`.
+2. Lee la transcripción entera. Corrige nombres y cifras en `textos`, marca lo importante entre `*asteriscos*` y quita lo que sobre con `quitar_frases`. Cuéntale a la persona qué se cortó y cuánto dura ahora.
+3. Propón un estilo de subtítulos (`su_*`), música y unos pocos elementos en las palabras clave. No tapes la cara. Los estilos `su_*` y muchos elementos son de Pro; sin licencia se corta y se limpia la voz: dilo antes de proponerlos.
+4. `preview`, enséñala, y con su sí `build`. El video original no se toca.
 
 ## 4. Enséñalo antes de tocar CapCut
 

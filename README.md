@@ -37,6 +37,7 @@ irm https://motionstudio.willksoft.dev/instalar.ps1 | iex
 
 ## Qué pedirle
 
+- «Edita este video donde hablo: quita las pausas y los errores y ponle subtítulos»
 - «Hazme un reel para mi cafetería con estas tres fotos»
 - «Añade una notificación animada en el segundo 4 del video que tengo abierto»
 - «Pon un lower third con mi nombre y mi cargo»
@@ -60,5 +61,3 @@ Claude connector for Motion Studio, a Windows app that builds editable motion gr
 ## Licencia
 
 El contenido de este repositorio es [MIT](LICENSE). El programa Motion Studio, sus elementos y sus plantillas no lo son: se rigen por sus [términos](https://motionstudio.willksoft.dev/terminos).
-
-Motion Studio no está asociado a CapCut, ByteDance ni Anthropic.
