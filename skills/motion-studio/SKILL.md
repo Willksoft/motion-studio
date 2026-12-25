@@ -13,15 +13,16 @@ Llama a `motion_studio_status`.
 
 - **Responde:** dice si CapCut está instalado, si hay Pro y qué elementos son gratis. Sigue en el paso 2.
 - **La herramienta no existe o falla:** mira si está `%LOCALAPPDATA%\Programs\Motion Studio\motion-studio-mcp.exe`.
-  - **Está:** el conector no arrancó en esta sesión. Pide que escriba `/reload-plugins --force` o que abra una sesión nueva. Para no parar, usa la consola (abajo).
-  - **No está:** pregunta si quiere instalarlo ahora. Explica que se descargan unos 239 MB desde GitHub, que se instala solo para su usuario y que el instalador aún no tiene firma digital. Con su sí, ejecuta en PowerShell, con un límite de 10 minutos:
+  - **Está:** el conector no arrancó en esta sesión. Ejecuta `motion-studio-mcp.exe conectar`, que lo deja puesto en los programas con IA del equipo, y pide que abra una sesión nueva (en Claude Code vale `/reload-plugins --force`). Para no parar, usa la consola (abajo).
+  - **No está:** pregunta si quiere instalarlo ahora. Explica que se descargan unos 240 MB desde GitHub, que se instala solo para su usuario, que el instalador aún no tiene firma digital y que se conecta a los programas con IA que tenga. Con su sí, ejecuta, con un límite de 10 minutos:
 
     ```powershell
-    irm https://motionstudio.willksoft.dev/instalar.ps1 | iex
+    powershell -c "irm https://motionstudio.willksoft.dev/instalar.ps1 | iex"
     ```
 
     El script comprueba la huella del archivo antes de instalar. Al terminar, vuelve a comprobar.
-- **No es Windows:** dile que Motion Studio solo funciona en Windows y para ahí.
+- **Es un Mac:** con su sí, ejecuta `curl -fsSL https://motionstudio.willksoft.dev/instalar.sh | bash`. Si responde que la versión para Mac todavía no está lista, díselo y para ahí.
+- **Es Linux o un celular:** no funciona ahí; díselo y para.
 - **Falta CapCut:** no lo instales tú; dale https://www.capcut.com/tools/desktop-video-editor y sigue cuando lo tenga.
 
 ### Consola, mientras el conector no esté cargado
@@ -31,6 +32,7 @@ $m = "$env:LOCALAPPDATA\Programs\Motion Studio\motion-studio-mcp.exe"
 & $m estado
 & $m activar CORREO          # manda el código
 & $m activar CORREO CÓDIGO   # activa Pro
+& $m conectar                # lo pone en Claude, Cursor, VS Code, Codex, Gemini, Antigravity…
 '{"action":"elements","query":"precio"}' | & $m accion
 ```
 
@@ -53,6 +55,14 @@ Si dice «hazlo tú», elige, cuenta en una línea qué elegiste y sigue. Nunca 
 |---|---|
 | Un elemento en el video que ya tiene abierto | `capcut_elements` (con `sheet: true` para elegir por la vista) → `capcut_element_preview` → `capcut_element_add` |
 | Editar un video donde alguien habla (quitar pausas y errores, subtítulos, animaciones) | `capcut_edit_recording`: `plan` → corregir → `preview` → `build` |
+| Que una frase suya se mueva | `capcut_element_add` con `tx_clic` (12 animaciones gratis) o `tx_clic_pro` (las 40): `texto` y `anima`; con `id` en `capcut_elements` ves los nombres |
+| Un título de reel de dos o tres renglones | `tt_*`: cada trozo tiene su texto, su color y su forma de llegar. Para una sola palabra, `pw_*` |
+| Animar su logo | `li_*` con su archivo en `logo` (SVG o PNG transparente). Si solo tiene un JPG con fondo, pídele el PNG |
+| Subtítulos para un video ya editado, a la par de la voz | `capcut_captions` con `file` (escucha el video en su PC) o sin nada (toma los automáticos del proyecto abierto) → corregir con `text` → `capcut_element_preview` → `capcut_element_add` con lo que devuelve en `usa` |
+| Animar su flyer de Photoshop | `capcut_flyer_psd` (Pro): enseña las piezas numeradas; elige cómo entra cada una en `pieces` → vista previa → añadir, con el tamaño que devuelve |
+| Unir dos canciones o terminar una | `capcut_join_songs` (Pro): `info` → una forma con `test: true` para escuchar el cambio → sin `test` |
+| Saber qué sonido poner | `capcut_sounds` con la categoría, el elemento o la entrada del texto |
+| Usarlo en otro editor | `capcut_element_export` (Pro): guarda el elemento en un .mov sin fondo |
 | Un video corto hecho con la biblioteca | `capcut_elements_mix` |
 | Una plantilla de marca | `capcut_motion_template` (Pro) |
 | Algo a medida o recrear un estilo | `capcut_motion_guide` entera, luego `capcut_motion_preview` y `capcut_motion_build` (Pro) |
@@ -69,6 +79,14 @@ Si necesitas ver ejemplos de ritmo, subtítulos o montajes, lee https://raw.gith
 3. Propón un estilo de subtítulos (`su_*`), música y unos pocos elementos en las palabras clave. No tapes la cara. Los estilos `su_*` y muchos elementos son de Pro; sin licencia se corta y se limpia la voz: dilo antes de proponerlos.
 4. `preview`, enséñala, y con su sí `build`. El video original no se toca.
 
+### Sonido
+
+Antes de añadir un sonido, consulta `capcut_sounds`. Flyers, tráilers y portadas llevan sonido de cine: golpes graves, aire oscuro y silencios. Los pops y brillos son solo para chats, stickers y cosas alegres. En los textos, el sonido sigue a cómo llega la letra: barrido grave para la palabra enorme, un toque fino para la frase chica, y siempre más bajo que la voz. Ante la duda, silencio.
+
+### Qué podrá cambiar después en CapCut
+
+Lo añadido llega como un clip combinado: con doble clic se abre y dentro están las capas. Los textos, formas, fotos y sonidos se cambian ahí. Los colores y las fuentes también. Un texto que entra letra por letra trae una capa por letra, y las piezas de un PSD son imágenes: para cambiar esas palabras es más rápido ajustar el elemento en Motion Studio y volver a añadirlo.
+
 ## 4. Enséñalo antes de tocar CapCut
 
 1. Haz la vista previa y mírala tú primero: textos cortados, choques, contraste.
@@ -78,7 +96,7 @@ Si necesitas ver ejemplos de ritmo, subtítulos o montajes, lee https://raw.gith
 
 ## Gratis y Pro
 
-- Gratis trae 74 elementos. `solo_en_pro` marca los que necesitan Pro.
+- Gratis trae 305 de los 1.652 elementos, repartidos por todas las categorías. `solo_en_pro` marca los que necesitan Pro.
 - Si pide algo de Pro y no lo tiene, dilo una vez, ofrece lo más parecido que sea gratis y da el enlace: https://motionstudio.willksoft.dev/#precios ($49 una sola vez o $9.99 al mes; hasta el 24 de enero de 2027, $4.99 al mes, que se conserva mientras no cancele). No insistas ni compres por la persona.
 - Si ya compró, llama a `motion_studio_activate` con `email` (el correo de su compra). Le llega un código de 6 números: pídeselo y repite con `email` y `code`. No busques el código en su correo. También sirve su clave en `key` (`MOTION-…`). No repitas la clave ni el código en tus respuestas ni los guardes en archivos.
 

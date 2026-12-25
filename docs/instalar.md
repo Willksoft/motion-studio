@@ -12,38 +12,43 @@ Necesitas Windows 10 u 11 de 64 bits y [CapCut de escritorio](https://www.capcut
 
 Se instala solo para tu usuario y no pide permisos de administrador.
 
-## El programa y el conector juntos
+## Con una línea
 
-Pega esto en Claude Code:
+Pégala en PowerShell, en CMD o en la terminal de tu editor:
+
+```powershell
+powershell -c "irm https://motionstudio.willksoft.dev/instalar.ps1 | iex"
+```
+
+Descarga el instalador, comprueba que es el original, lo instala y lo conecta a los programas con IA que tengas. El [script](../instalar.ps1) está a la vista. Para instalar sin conectar ninguno, escribe antes `$env:MOTION_SIN_IA = 1`.
+
+## Que lo haga tu IA
+
+Pega esto en Claude Code, Cursor, Codex o el que uses:
 
 ```
 Instala Motion Studio desde https://github.com/Willksoft/motion-studio
 ```
 
-O ejecuta esto en PowerShell:
-
-```powershell
-irm https://motionstudio.willksoft.dev/instalar.ps1 | iex
-```
-
-El [script](../instalar.ps1) comprueba que el archivo descargado es el original antes de instalarlo.
-
 ## Solo el conector
 
-En Claude Code:
+Con el programa ya instalado, abre **Ajustes**, **Programa**, y en **Pedírselo a tu IA** pulsa **Conectar** junto al que uses: Claude, Claude Code, Cursor, VS Code, Windsurf, Codex, Gemini CLI, Antigravity, Cline, Kiro, OpenCode, Copilot CLI o LM Studio. Después ciérralo y ábrelo.
 
-```
-/plugin marketplace add Willksoft/motion-studio
-/plugin install motion-studio@motion-studio
+A los que leen skills les instala también la [guía de Motion Studio](../skills/motion-studio/SKILL.md).
+
+Desde la terminal es lo mismo:
+
+```powershell
+& "$env:LOCALAPPDATA\Programs\Motion Studio\motion-studio-mcp.exe" conectar
 ```
 
-En la app de Claude para Windows, añade esto a `%APPDATA%\Claude\claude_desktop_config.json`, con tu nombre de usuario, y reinicia la app:
+`conectar cursor` conecta solo ese y `desconectar cursor` lo quita. Antes de tocar un archivo, guarda una copia al lado.
+
+Para otro programa que acepte conectores MCP, usa esta configuración con tu nombre de usuario:
 
 ```json
 { "mcpServers": { "motion-studio": { "command": "C:\\Users\\TU_USUARIO\\AppData\\Local\\Programs\\Motion Studio\\motion-studio-mcp.exe" } } }
 ```
-
-Si el archivo ya tiene otros conectores, agrega `motion-studio` dentro de `mcpServers`.
 
 ## Activar Pro
 
@@ -56,4 +61,4 @@ Pro vale para 2 computadoras.
 
 ## Qué trae la versión gratis
 
-74 elementos y sonidos, sin marca de agua: textos, transiciones, fondos, botones, cursores, contadores, gráficos, formas y animaciones, entre otros. Pro abre los 978, con las plantillas, los montajes y los videos a medida.
+305 elementos y sonidos, sin marca de agua: textos, transiciones, fondos, botones, cursores, contadores, gráficos, formas y animaciones, entre otros. Pro abre los 1.652, con las plantillas, los montajes y los videos a medida.

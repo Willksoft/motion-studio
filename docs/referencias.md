@@ -11,7 +11,7 @@ Para que Claude u otra IA vea cómo son los videos y los elementos, y los use al
 3. Busca el elemento por su `id` con `capcut_elements`, que da sus ajustes. Luego `capcut_element_preview` y, con el sí de la persona, `capcut_element_add`.
 4. Los elementos marcados Pro necesitan licencia. Dilo antes de proponerlos.
 
-Las miniaturas son un cuadro fijo; el enlace de cada nombre abre la animación. Aquí hay una selección: `capcut_elements` lista los 978.
+Las miniaturas son un cuadro fijo; el enlace de cada nombre abre la animación. Aquí hay una selección: `capcut_elements` lista los 1.652.
 
 ## Videos
 

@@ -29,8 +29,8 @@ Conviene revisar los nombres propios y las cifras de los subtítulos, porque la 
 
 ## Gratis y Pro
 
-- **Gratis:** añadir los 74 elementos, y cortar y limpiar grabaciones.
-- **Pro:** los 978 elementos, las plantillas y los videos a medida.
+- **Gratis:** añadir los 305 elementos gratis, y cortar y limpiar grabaciones.
+- **Pro:** los 1.652 elementos, las plantillas y los videos a medida.
 
 ## Si Claude no encuentra las herramientas
 

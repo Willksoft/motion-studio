@@ -1,8 +1,8 @@
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="logo-oscuro.svg"><img src="logo.svg" alt="Motion Studio" width="320"></picture></p>
 
-Motion graphics editables para CapCut y Claude.
+Motion graphics editables para CapCut, desde el programa o con tu IA.
 
-Este es el conector para Claude: le dices qué video quieres y lo crea en CapCut.
+Este es el conector para Claude, Cursor, VS Code, Codex, Gemini y cualquier IA que acepte MCP: le dices qué video quieres y lo crea en CapCut.
 
 **[Web y precios](https://motionstudio.willksoft.dev)** · **[Descargar](https://github.com/Willksoft/motion-studio/releases/latest)** · **[Docs](docs/README.md)** · **[Muestras](#muestras)**
 
@@ -48,7 +48,7 @@ Instala Motion Studio desde https://github.com/Willksoft/motion-studio
 O ejecuta esto en PowerShell:
 
 ```powershell
-irm https://motionstudio.willksoft.dev/instalar.ps1 | iex
+powershell -c "irm https://motionstudio.willksoft.dev/instalar.ps1 | iex"
 ```
 
 [Más formas de instalarlo](docs/instalar.md)
@@ -64,21 +64,21 @@ irm https://motionstudio.willksoft.dev/instalar.ps1 | iex
 
 ## Gratis y Pro
 
-La versión gratis trae 74 elementos. Pro incluye los 978, las plantillas y los videos a medida, en 2 computadoras: $49 una sola vez o $9.99 al mes. Hasta el 24 de enero de 2027, el plan mensual cuesta $4.99 y conservas ese precio mientras no canceles. [Ver precios](https://motionstudio.willksoft.dev/#precios)
+La versión gratis trae 305 elementos y sonidos. Pro incluye los 1.652, las plantillas y los videos a medida, en 2 computadoras: $49 una sola vez o $9.99 al mes. Hasta el 24 de enero de 2027, el plan mensual cuesta $4.99 y conservas ese precio mientras no canceles. [Ver precios](https://motionstudio.willksoft.dev/#precios)
 
-## Pasos para Claude
+## Pasos para el asistente (Claude, Cursor, Codex, Gemini…)
 
 Si alguien te pasó este enlace para instalar Motion Studio:
 
-1. Comprueba que está en Windows y cuéntale qué se va a instalar: el programa (unos 240 MB, solo para su usuario, sin permisos de administrador y todavía sin firma digital) y este conector.
-2. Con su sí, ejecuta en PowerShell `irm https://motionstudio.willksoft.dev/instalar.ps1 | iex` (límite de 10 minutos). [El script está aquí](instalar.ps1) para que lo revises.
+1. Comprueba que está en Windows y cuéntale qué se va a instalar: el programa (unos 240 MB, solo para su usuario, sin permisos de administrador y todavía sin firma digital) y el conector, que se añade a los programas con IA que tenga.
+2. Con su sí, ejecuta `powershell -c "irm https://motionstudio.willksoft.dev/instalar.ps1 | iex"` (límite de 10 minutos). [El script está aquí](instalar.ps1) para que lo revises. Si no quiere el conector en sus otros programas, define antes `MOTION_SIN_IA=1`.
 3. Para ver cómo son los videos y los elementos, mira [docs/referencias.md](docs/referencias.md).
 4. Lee [skills/motion-studio/SKILL.md](skills/motion-studio/SKILL.md) y síguelo. Hasta que se cargue el conector en una sesión nueva, puedes usar la consola que explica.
 
 <!-- colecciones: lo escribe readme.py -->
 ## Muestras
 
-94 de los 978 elementos. Se pueden cambiar los textos, los colores, las fotos y los tiempos.
+94 de los 1.652 elementos. Se pueden cambiar los textos, los colores, las fotos y los tiempos.
 
 ### Textos
 
@@ -175,7 +175,7 @@ Si alguien te pasó este enlace para instalar Motion Studio:
 
 ## English
 
-Claude connector for Motion Studio, a Windows app that builds editable motion graphics in CapCut desktop. Paste `Install Motion Studio from https://github.com/Willksoft/motion-studio` into Claude Code, or run the PowerShell line above. The free version includes 74 elements; [Pro](https://motionstudio.willksoft.dev/#precios) unlocks all 978. The app interface is in Spanish.
+AI connector (Claude, Cursor, VS Code, Codex, Gemini and any MCP client) for Motion Studio, a Windows app that builds editable motion graphics in CapCut desktop. Paste `Install Motion Studio from https://github.com/Willksoft/motion-studio` into Claude Code, or run the PowerShell line above. The free version includes 74 elements; [Pro](https://motionstudio.willksoft.dev/#precios) unlocks all 978. The app interface is in Spanish.
 
 ## Licencia
 
