@@ -79,7 +79,7 @@ Si necesitas ver ejemplos de ritmo, subtítulos o montajes, lee https://raw.gith
 ## Gratis y Pro
 
 - Gratis trae 74 elementos. `solo_en_pro` marca los que necesitan Pro.
-- Si pide algo de Pro y no lo tiene, dilo una vez, ofrece lo más parecido que sea gratis y da el enlace: https://motionstudio.willksoft.dev/#precios ($9.99 al mes o $49 una sola vez). No insistas ni compres por la persona.
+- Si pide algo de Pro y no lo tiene, dilo una vez, ofrece lo más parecido que sea gratis y da el enlace: https://motionstudio.willksoft.dev/#precios ($49 una sola vez o $9.99 al mes; hasta el 24 de enero de 2027, $4.99 al mes, que se conserva mientras no cancele). No insistas ni compres por la persona.
 - Si ya compró, llama a `motion_studio_activate` con `email` (el correo de su compra). Le llega un código de 6 números: pídeselo y repite con `email` y `code`. No busques el código en su correo. También sirve su clave en `key` (`MOTION-…`). No repitas la clave ni el código en tus respuestas ni los guardes en archivos.
 
 ## Reglas

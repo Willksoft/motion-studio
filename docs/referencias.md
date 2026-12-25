@@ -11,7 +11,7 @@ Para que Claude u otra IA vea cómo son los videos y los elementos, y los use al
 3. Busca el elemento por su `id` con `capcut_elements`, que da sus ajustes. Luego `capcut_element_preview` y, con el sí de la persona, `capcut_element_add`.
 4. Los elementos marcados Pro necesitan licencia. Dilo antes de proponerlos.
 
-Las miniaturas son un cuadro fijo; el enlace de cada nombre abre la animación. Aquí hay una selección: `capcut_elements` lista los 873.
+Las miniaturas son un cuadro fijo; el enlace de cada nombre abre la animación. Aquí hay una selección: `capcut_elements` lista los 978.
 
 ## Videos
 
@@ -154,6 +154,19 @@ Los dos tutoriales siguen la misma forma: un paso numerado por escena, frase cor
 - `g_carpeta`: [Carpeta de cristal](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/g_carpeta.webp), Pro
 - `interruptor`: [Interruptor](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/interruptor.webp), gratis
 - `antes`: [Antes y después](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/antes.webp), gratis
+
+### Chats
+
+![Miniaturas de Chats con su id](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/hojas/elementos-chats.jpg)
+
+- `ch_lq_whatsapp`: [Cristal líquido · WhatsApp](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/ch_lq_whatsapp.webp), Pro
+- `ch_s_liquido`: [Mensajes de cristal líquido](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/ch_s_liquido.webp), Pro
+- `ch_voz_c`: [Nota de voz de cristal](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/ch_voz_c.webp), Pro
+- `ch_encuesta_c`: [Encuesta en el chat de cristal](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/ch_encuesta_c.webp), Pro
+- `ch_reaccion_c`: [Reaccionar a un mensaje de cristal](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/ch_reaccion_c.webp), Pro
+- `ch_venta_c`: [Venta por chat de cristal](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/ch_venta_c.webp), Pro
+- `ch_vi_mensajes`: [Vidrio esmerilado · Mensajes](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/ch_vi_mensajes.webp), Pro
+- `ch_m_holo`: [Chat holográfico](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/ch_m_holo.webp), Pro
 
 ### Cristal
 

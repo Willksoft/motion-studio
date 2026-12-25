@@ -64,7 +64,7 @@ irm https://motionstudio.willksoft.dev/instalar.ps1 | iex
 
 ## Gratis y Pro
 
-La versión gratis trae 74 elementos. Pro incluye los 872, las plantillas y los videos a medida: $9.99 al mes o $49 una sola vez, en 2 computadoras. [Ver precios](https://motionstudio.willksoft.dev/#precios)
+La versión gratis trae 74 elementos. Pro incluye los 978, las plantillas y los videos a medida, en 2 computadoras: $49 una sola vez o $9.99 al mes. Hasta el 24 de enero de 2027, el plan mensual cuesta $4.99 y conservas ese precio mientras no canceles. [Ver precios](https://motionstudio.willksoft.dev/#precios)
 
 ## Pasos para Claude
 
@@ -78,7 +78,7 @@ Si alguien te pasó este enlace para instalar Motion Studio:
 <!-- colecciones: lo escribe readme.py -->
 ## Muestras
 
-86 de los 872 elementos. Se pueden cambiar los textos, los colores, las fotos y los tiempos.
+94 de los 978 elementos. Se pueden cambiar los textos, los colores, las fotos y los tiempos.
 
 ### Textos
 
@@ -106,6 +106,13 @@ Si alguien te pasó este enlace para instalar Motion Studio:
 <table>
 <tr><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/precio.webp" alt="Tarjeta de precio" width="210"><br>Tarjeta de precio</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/neon3.webp" alt="Tarjetas de neón" width="210"><br>Tarjetas de neón</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/u_bento.webp" alt="Panel de tarjetas (bento)" width="210"><br>Panel de tarjetas (bento)</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/rc_compara.webp" alt="Antes contra ahora" width="210"><br>Antes contra ahora</td></tr>
 <tr><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/bt_cristal.webp" alt="Cristal de color" width="210"><br>Cristal de color</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/g_carpeta.webp" alt="Carpeta de cristal" width="210"><br>Carpeta de cristal</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/interruptor.webp" alt="Interruptor" width="210"><br>Interruptor</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/antes.webp" alt="Antes y después" width="210"><br>Antes y después</td></tr>
+</table>
+
+### Chats
+
+<table>
+<tr><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/ch_lq_whatsapp.webp" alt="Cristal líquido · WhatsApp" width="210"><br>Cristal líquido · WhatsApp</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/ch_s_liquido.webp" alt="Mensajes de cristal líquido" width="210"><br>Mensajes de cristal líquido</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/ch_voz_c.webp" alt="Nota de voz de cristal" width="210"><br>Nota de voz de cristal</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/ch_encuesta_c.webp" alt="Encuesta en el chat de cristal" width="210"><br>Encuesta en el chat de cristal</td></tr>
+<tr><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/ch_reaccion_c.webp" alt="Reaccionar a un mensaje de cristal" width="210"><br>Reaccionar a un mensaje de cristal</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/ch_venta_c.webp" alt="Venta por chat de cristal" width="210"><br>Venta por chat de cristal</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/ch_vi_mensajes.webp" alt="Vidrio esmerilado · Mensajes" width="210"><br>Vidrio esmerilado · Mensajes</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/ch_m_holo.webp" alt="Chat holográfico" width="210"><br>Chat holográfico</td></tr>
 </table>
 
 ### Cristal
@@ -168,7 +175,7 @@ Si alguien te pasó este enlace para instalar Motion Studio:
 
 ## English
 
-Claude connector for Motion Studio, a Windows app that builds editable motion graphics in CapCut desktop. Paste `Install Motion Studio from https://github.com/Willksoft/motion-studio` into Claude Code, or run the PowerShell line above. The free version includes 74 elements; [Pro](https://motionstudio.willksoft.dev/#precios) unlocks all 872. The app interface is in Spanish.
+Claude connector for Motion Studio, a Windows app that builds editable motion graphics in CapCut desktop. Paste `Install Motion Studio from https://github.com/Willksoft/motion-studio` into Claude Code, or run the PowerShell line above. The free version includes 74 elements; [Pro](https://motionstudio.willksoft.dev/#precios) unlocks all 978. The app interface is in Spanish.
 
 ## Licencia
 

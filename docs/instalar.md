@@ -56,4 +56,4 @@ Pro vale para 2 computadoras.
 
 ## Qué trae la versión gratis
 
-74 elementos y sonidos, sin marca de agua: textos, transiciones, fondos, botones, cursores, contadores, gráficos, formas y animaciones, entre otros. Pro abre los 872, con las plantillas, los montajes y los videos a medida.
+74 elementos y sonidos, sin marca de agua: textos, transiciones, fondos, botones, cursores, contadores, gráficos, formas y animaciones, entre otros. Pro abre los 978, con las plantillas, los montajes y los videos a medida.
