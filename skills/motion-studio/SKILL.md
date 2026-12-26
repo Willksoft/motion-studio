@@ -14,7 +14,7 @@ Llama a `motion_studio_status`.
 - **Responde:** dice si CapCut está instalado, si hay Pro y qué elementos son gratis. Sigue en el paso 2.
 - **La herramienta no existe o falla:** mira si está `%LOCALAPPDATA%\Programs\Motion Studio\motion-studio-mcp.exe`.
   - **Está:** el conector no arrancó en esta sesión. Ejecuta `motion-studio-mcp.exe conectar`, que lo deja puesto en los programas con IA del equipo, y pide que abra una sesión nueva (en Claude Code vale `/reload-plugins --force`). Para no parar, usa la consola (abajo).
-  - **No está:** pregunta si quiere instalarlo ahora. Explica que se descargan unos 240 MB desde GitHub, que se instala solo para su usuario, que el instalador aún no tiene firma digital y que se conecta a los programas con IA que tenga. Con su sí, ejecuta, con un límite de 10 minutos:
+  - **No está:** pregunta si quiere instalarlo ahora. Explica que se descargan unos 160 MB desde GitHub, que se instala solo para su usuario, que el instalador aún no tiene firma digital y que se conecta a los programas con IA que tenga. Con su sí, ejecuta, con un límite de 10 minutos:
 
     ```powershell
     powershell -c "irm https://motionstudio.willksoft.dev/instalar.ps1 | iex"
