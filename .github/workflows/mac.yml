@@ -4,10 +4,11 @@ on:
   workflow_dispatch:
     inputs:
       version: {description: 'Versión', required: true, default: '0.9.6'}
+      maquina: {description: 'Tipo de Mac (arm64)', required: true, default: 'macos-15'}
 permissions: {contents: write}
 jobs:
   mac:
-    runs-on: macos-15
+    runs-on: ${{ inputs.maquina }}
     timeout-minutes: 60
     defaults: {run: {shell: bash, working-directory: obra}}
     env: {GH_TOKEN: '${{ github.token }}', VERSION: '${{ inputs.version }}', PYTHONUTF8: '1', MACOSX_DEPLOYMENT_TARGET: '13.0'}
