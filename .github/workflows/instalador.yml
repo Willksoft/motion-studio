@@ -70,6 +70,7 @@ jobs:
       - name: Ventana
         run: |
           open -a "Motion Studio"; sleep 40; screencapture -x ventana.png; pgrep -fl "Motion Studio.app/Contents/MacOS/Motion Studio"
+          osascript -e 'id of app "Motion Studio"' || true
       - uses: actions/upload-artifact@v4
         if: always()
         with: {name: ventana-mac, path: ventana.png, retention-days: 1, if-no-files-found: ignore}

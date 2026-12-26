@@ -21,6 +21,8 @@ instala() {
   dir=/Applications; [ -w "$dir" ] || { dir="$HOME/Applications"; mkdir -p "$dir"; }
   mkdir "$vol"; hdiutil attach "$tmp/ms.dmg" -nobrowse -readonly -mountpoint "$vol" -quiet
   app="$dir/Motion Studio.app"; ditto "$vol/Motion Studio.app" "$app.nuevo"; rm -rf "$app"; mv "$app.nuevo" "$app"
+  # que el Mac lo conozca ya: así lo encuentra Spotlight y se activa solo al comprar
+  /System/Library/Frameworks/CoreServices.framework/Frameworks/LaunchServices.framework/Support/lsregister -f "$app" 2>/dev/null || true
   di "Motion Studio quedó instalado en $dir." "Motion Studio is installed in $dir."
   if [ -z "${MOTION_SIN_IA:-}" ]; then "$app/Contents/MacOS/motion-studio-mcp" conectar >/dev/null 2>&1 && di 'Conectado a tus programas con IA. Ciérralos y ábrelos.' 'Connected to your AI apps. Restart them.' || true; fi
 }
