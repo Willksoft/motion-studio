@@ -14,7 +14,7 @@ instala() {
   dato() { printf '%s' "$v" | plutil -extract "$1" raw -o - - 2>/dev/null || true; }
   url="$(dato archivo_mac)"; sha="$(dato sha256_mac)"
   if [ -z "$url" ] || [ -z "$sha" ]; then di "La versión para Mac todavía no está lista. Avísanos si la quieres: contacto@willksoft.dev" "The Mac version is not ready yet. Tell us if you want it: contacto@willksoft.dev"; return 1; fi
-  tmp="$(mktemp -d)"; vol="$tmp/disco"; trap 'hdiutil detach "$vol" -quiet 2>/dev/null || true; rm -rf "$tmp"' EXIT
+  tmp="$(mktemp -d)"; vol="$tmp/disco"; trap "hdiutil detach '$vol' -quiet 2>/dev/null || true; rm -rf '$tmp'" EXIT      # con las rutas ya escritas: al salir, las variables de la función no existen
   di "Descargando Motion Studio $(dato version). Puede tardar unos minutos…" "Downloading Motion Studio $(dato version). This can take a few minutes…"
   curl -fL --progress-bar "$url" -o "$tmp/ms.dmg"
   if [ "$(shasum -a 256 "$tmp/ms.dmg" | cut -d' ' -f1)" != "$sha" ]; then di 'El archivo descargado no coincide con el original, así que no se instaló.' 'The downloaded file does not match the original, so nothing was installed.'; return 1; fi

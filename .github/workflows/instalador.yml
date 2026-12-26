@@ -66,7 +66,7 @@ jobs:
         run: |
           M="/Applications/Motion Studio.app/Contents/MacOS/motion-studio-mcp"
           for a in version estado "buscar contador dinero"; do echo "$a -> $("$M" $a | head -c 260)"; done
-          cat ~/.cursor/mcp.json; du -sh "/Applications/Motion Studio.app"
+          cat ~/.cursor/mcp.json; du -sh "/Applications/Motion Studio.app"; echo "discos montados: $(hdiutil info | grep -c "Motion Studio" || true)"
       - name: Ventana
         run: |
           open -a "Motion Studio"; sleep 40; screencapture -x ventana.png; pgrep -fl "Motion Studio.app/Contents/MacOS/Motion Studio"
