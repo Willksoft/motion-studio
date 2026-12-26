@@ -25,14 +25,14 @@ jobs:
         env: {CLAVE: '${{ secrets.MATERIAL }}'}
         run: |
           mkdir obra; cd obra; gh release download material -p material.bin -R "$GITHUB_REPOSITORY"
-          openssl enc -d -aes-256-cbc -pbkdf2 -iter 300000 -md sha256 -in material.bin -out m.zip -pass env:CLAVE; unzip -q m.zip; rm m.zip material.bin
+          openssl enc -d -aes-256-cbc -pbkdf2 -iter 300000 -md sha256 -in material.bin -out m.zip -pass env:CLAVE; python -m zipfile -e m.zip .; rm m.zip material.bin
       - name: Dibujar
         run: cd obra && python tools/nube_previas.py ${{ matrix.parte }} ${{ strategy.job-total }}
       - name: Cerrar
         if: always()
         env: {CLAVE: '${{ secrets.MATERIAL }}'}
         run: |
-          cd obra/sale; python -c "import glob,zipfile; z=zipfile.ZipFile('../s.zip','w'); [z.write(f) for f in glob.glob('*')]; z.close()"
+          mkdir -p obra/sale; cd obra/sale; python -c "import glob,zipfile; z=zipfile.ZipFile('../s.zip','w'); [z.write(f) for f in glob.glob('*')]; z.close()"
           openssl enc -aes-256-cbc -pbkdf2 -iter 300000 -md sha256 -salt -in ../s.zip -out ../../parte-${{ matrix.parte }}.bin -pass env:CLAVE
       - uses: actions/upload-artifact@v4
         if: always()

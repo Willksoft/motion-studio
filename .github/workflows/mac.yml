@@ -19,7 +19,7 @@ jobs:
         env: {CLAVE: '${{ secrets.MATERIAL }}'}
         run: |
           mkdir obra; cd obra; gh release download material -p material.bin -R "$GITHUB_REPOSITORY"
-          openssl enc -d -aes-256-cbc -pbkdf2 -iter 300000 -md sha256 -in material.bin -out m.zip -pass env:CLAVE; unzip -q m.zip; rm m.zip material.bin
+          openssl enc -d -aes-256-cbc -pbkdf2 -iter 300000 -md sha256 -in material.bin -out m.zip -pass env:CLAVE; python -m zipfile -e m.zip .; rm m.zip material.bin
       - name: Lector de video (LGPL, con el codificador del Mac)
         run: |
           V=7.1.1; curl -fsSL "https://ffmpeg.org/releases/ffmpeg-$V.tar.xz" | tar xJ; cd "ffmpeg-$V"
