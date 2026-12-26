@@ -35,6 +35,7 @@ jobs:
           Get-ChildItem "$env:APPDATA\Microsoft\Windows\Start Menu\Programs" -Recurse -Filter *Motion* | ForEach-Object Name
       - name: Vista previa pedida como una IA
         run: |
+          $OutputEncoding = New-Object Text.UTF8Encoding $false      # sin la marca BOM
           $s = '{"action": "element_preview", "id": "aviso"}' | & "$env:LOCALAPPDATA\Programs\Motion Studio\motion-studio-mcp.exe" accion; "aviso -> $s"
           if ("$s" -notmatch '"ok": true') { exit 1 }
       - name: Visor web de Microsoft
@@ -59,7 +60,7 @@ jobs:
           Start-Process "$d\unins000.exe" -ArgumentList '/VERYSILENT','/SUPPRESSMSGBOXES' -Wait; Start-Sleep 5
           "queda algo: $(Test-Path "$d\Motion Studio.exe")"
   mac:
-    strategy: {fail-fast: false, matrix: {en: [macos-14, macos-15]}}
+    strategy: {fail-fast: false, matrix: {en: [macos-15, macos-26]}}
     runs-on: ${{ matrix.en }}
     timeout-minutes: 20
     steps:
