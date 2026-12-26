@@ -37,7 +37,7 @@ Un flyer para tu evento, tu diseño de Photoshop en movimiento, subtítulos para
 
 ## Instalar
 
-Necesitas Windows 10 u 11 de 64 bits y [CapCut de escritorio](https://www.capcut.com/tools/desktop-video-editor).
+Necesitas Windows 10 u 11 de 64 bits y [CapCut de escritorio](https://www.capcut.com/tools/desktop-video-editor). En Mac con chip Apple (M1 o posterior) hay una beta: `curl -fsSL https://motionstudio.willksoft.dev/instalar.sh | bash`
 
 Pega esto en Claude Code:
 
@@ -70,7 +70,7 @@ La versión gratis trae 324 elementos y sonidos. Pro incluye los 1.901, las plan
 
 Si alguien te pasó este enlace para instalar Motion Studio:
 
-1. Comprueba que está en Windows y cuéntale qué se va a instalar: el programa (unos 160 MB, solo para su usuario, sin permisos de administrador y todavía sin firma digital) y el conector, que se añade a los programas con IA que tenga.
+1. Comprueba que está en Windows (en un Mac con chip Apple, la beta se instala con `curl -fsSL https://motionstudio.willksoft.dev/instalar.sh | bash`) y cuéntale qué se va a instalar: el programa (unos 160 MB, solo para su usuario, sin permisos de administrador y todavía sin firma digital) y el conector, que se añade a los programas con IA que tenga.
 2. Con su sí, ejecuta `powershell -c "irm https://motionstudio.willksoft.dev/instalar.ps1 | iex"` (límite de 10 minutos). [El script está aquí](instalar.ps1) para que lo revises. Si no quiere el conector en sus otros programas, define antes `MOTION_SIN_IA=1`.
 3. Para ver cómo son los videos y los elementos, mira [docs/referencias.md](docs/referencias.md).
 4. Lee [skills/motion-studio/SKILL.md](skills/motion-studio/SKILL.md) y síguelo. Hasta que se cargue el conector en una sesión nueva, puedes usar la consola que explica.

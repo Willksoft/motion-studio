@@ -43,7 +43,7 @@ Vuelves a la versión gratis y conservas los videos que ya hiciste. Puedes cance
 
 ## ¿Funciona en Mac o en el celular?
 
-Por ahora, solo en Windows.
+En Windows y en Mac con chip Apple (M1 o posterior). La versión para Mac es una beta: pruébala gratis antes de comprar Pro. Al añadir, usa tu último proyecto guardado y lo pone al principio; el video se exporta a mano. En el celular no funciona.
 
 ## Otra cosa
 

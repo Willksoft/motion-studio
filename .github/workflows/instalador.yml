@@ -1,4 +1,4 @@
-# Instala Motion Studio en un Windows recién hecho, como lo haría una persona, y comprueba que abre y que la terminal responde.
+# Instala Motion Studio en un Windows y en un Mac recién hechos, como lo haría una persona, y comprueba que abre y que la terminal responde.
 name: Probar el instalador
 on:
   workflow_dispatch:
@@ -54,3 +54,22 @@ jobs:
           $d = "$env:LOCALAPPDATA\Programs\Motion Studio"
           Start-Process "$d\unins000.exe" -ArgumentList '/VERYSILENT','/SUPPRESSMSGBOXES' -Wait; Start-Sleep 5
           "queda algo: $(Test-Path "$d\Motion Studio.exe")"
+  mac:
+    runs-on: macos-15
+    timeout-minutes: 20
+    steps:
+      - name: Instalar con una línea
+        run: |
+          mkdir -p ~/.cursor
+          curl -fsSL https://motionstudio.willksoft.dev/instalar.sh | bash
+      - name: Terminal
+        run: |
+          M="/Applications/Motion Studio.app/Contents/MacOS/motion-studio-mcp"
+          for a in version estado "buscar contador dinero"; do echo "$a -> $("$M" $a | head -c 260)"; done
+          cat ~/.cursor/mcp.json; du -sh "/Applications/Motion Studio.app"
+      - name: Ventana
+        run: |
+          open -a "Motion Studio"; sleep 40; screencapture -x ventana.png; pgrep -fl "Motion Studio.app/Contents/MacOS/Motion Studio"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: ventana-mac, path: ventana.png, retention-days: 1, if-no-files-found: ignore}
