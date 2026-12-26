@@ -10,6 +10,7 @@ instala() {
   di() { if [ "$es" = 1 ]; then echo "$1"; else echo "$2"; fi; }
   if [ "$(uname -s)" != Darwin ]; then di "Este comando es para Mac. En Windows: powershell -c \"irm $web/instalar.ps1 | iex\"" "This command is for Mac. On Windows: powershell -c \"irm $web/instalar.ps1 | iex\""; return 1; fi
   if [ "$(sysctl -n hw.optional.arm64 2>/dev/null || echo 0)" != 1 ]; then di 'Motion Studio para Mac necesita un chip de Apple (M1 o posterior).' 'Motion Studio for Mac needs an Apple chip (M1 or later).'; return 1; fi
+  if [ "$(sw_vers -productVersion | cut -d. -f1)" -lt 13 ]; then di 'Motion Studio necesita macOS 13 o posterior. Actualiza tu Mac e inténtalo de nuevo.' 'Motion Studio needs macOS 13 or later. Update your Mac and try again.'; return 1; fi
   v="$(curl -fsSL "$web/version.json")" || { di 'No hay conexión. Revisa tu internet e inténtalo de nuevo.' 'No connection. Check your internet and try again.'; return 1; }
   dato() { printf '%s' "$v" | plutil -extract "$1" raw -o - - 2>/dev/null || true; }
   url="$(dato archivo_mac)"; sha="$(dato sha256_mac)"

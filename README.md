@@ -37,7 +37,7 @@ Un flyer para tu evento, tu diseño de Photoshop en movimiento, subtítulos para
 
 ## Instalar
 
-Necesitas Windows 10 u 11 de 64 bits y [CapCut de escritorio](https://www.capcut.com/tools/desktop-video-editor). En Mac con chip Apple (M1 o posterior) hay una beta: `curl -fsSL https://motionstudio.willksoft.dev/instalar.sh | bash`
+Necesitas Windows 10 u 11 de 64 bits y [CapCut de escritorio](https://www.capcut.com/tools/desktop-video-editor). En Mac con chip Apple (M1 o posterior) y macOS 13 o posterior hay una beta: `curl -fsSL https://motionstudio.willksoft.dev/instalar.sh | bash`
 
 Pega esto en Claude Code:
 

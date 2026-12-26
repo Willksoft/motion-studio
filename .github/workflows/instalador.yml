@@ -33,6 +33,10 @@ jobs:
           foreach ($a in @('version'), @('estado'), @('buscar', 'contador', 'dinero')) { $s = (& $m @a) -join ' '; "$($a -join ' ') -> $($s.Substring(0, [Math]::Min(260, $s.Length)))" }
           Get-Content "$env:USERPROFILE\.cursor\mcp.json" -ErrorAction SilentlyContinue
           Get-ChildItem "$env:APPDATA\Microsoft\Windows\Start Menu\Programs" -Recurse -Filter *Motion* | ForEach-Object Name
+      - name: Vista previa pedida como una IA
+        run: |
+          $s = '{"action": "element_preview", "id": "aviso"}' | & "$env:LOCALAPPDATA\Programs\Motion Studio\motion-studio-mcp.exe" accion; "aviso -> $s"
+          if ("$s" -notmatch '"ok": true') { exit 1 }
       - name: Visor web de Microsoft
         run: |
           $k = 'Microsoft\EdgeUpdate\Clients\{F3017226-FE2A-4295-8BDF-00C3A9A7E4C5}'
@@ -55,22 +59,32 @@ jobs:
           Start-Process "$d\unins000.exe" -ArgumentList '/VERYSILENT','/SUPPRESSMSGBOXES' -Wait; Start-Sleep 5
           "queda algo: $(Test-Path "$d\Motion Studio.exe")"
   mac:
-    runs-on: macos-15
+    strategy: {fail-fast: false, matrix: {en: [macos-14, macos-15]}}
+    runs-on: ${{ matrix.en }}
     timeout-minutes: 20
     steps:
       - name: Instalar con una línea
+        env: {FICHA: '${{ inputs.ficha }}', RAMA: '${{ inputs.rama }}'}
         run: |
-          mkdir -p ~/.cursor
-          curl -fsSL https://motionstudio.willksoft.dev/instalar.sh | bash
+          mkdir -p ~/.cursor; U=https://motionstudio.willksoft.dev/instalar.sh
+          if [ -n "$RAMA" ]; then U="https://raw.githubusercontent.com/$GITHUB_REPOSITORY/$RAMA/instalar.sh"; fi
+          if [ -n "$FICHA" ]; then mkdir web; printf '%s' "$FICHA" > web/version.json; nohup python3 -m http.server 8000 --bind 127.0.0.1 --directory web >/dev/null 2>&1 & sleep 3; fi
+          if [ -n "$FICHA" ]; then export MOTION_WEB=http://127.0.0.1:8000; fi
+          curl -fsSL "$U" | bash
       - name: Terminal
         run: |
           M="/Applications/Motion Studio.app/Contents/MacOS/motion-studio-mcp"
           for a in version estado "buscar contador dinero"; do echo "$a -> $("$M" $a | head -c 260)"; done
           cat ~/.cursor/mcp.json; du -sh "/Applications/Motion Studio.app"; echo "discos montados: $(hdiutil info | grep -c "Motion Studio" || true)"
+      - name: Vista previa pedida como una IA
+        run: |
+          M="/Applications/Motion Studio.app/Contents/MacOS/motion-studio-mcp"; sw_vers -productVersion
+          for i in aviso m_golpes; do S="$(echo "{\"action\": \"element_preview\", \"id\": \"$i\"}" | "$M" accion)"; echo "$i -> $S" | head -c 260; echo; echo "$S" | grep -q '"ok": true'; done
+          ls ~/Library/Application\ Support/Motion\ Studio/clips
       - name: Ventana
         run: |
           open -a "Motion Studio"; sleep 40; screencapture -x ventana.png; pgrep -fl "Motion Studio.app/Contents/MacOS/Motion Studio"
           osascript -e 'id of app "Motion Studio"' || true
       - uses: actions/upload-artifact@v4
         if: always()
-        with: {name: ventana-mac, path: ventana.png, retention-days: 1, if-no-files-found: ignore}
+        with: {name: 'ventana-${{ matrix.en }}', path: ventana.png, retention-days: 1, if-no-files-found: ignore}

@@ -21,7 +21,7 @@ Llama a `motion_studio_status`.
     ```
 
     El script comprueba la huella del archivo antes de instalar. Al terminar, vuelve a comprobar.
-- **Es un Mac:** con su sí, ejecuta `curl -fsSL https://motionstudio.willksoft.dev/instalar.sh | bash`. Es una beta y necesita un chip de Apple (M1 o posterior); si el script dice que no se puede, díselo y para ahí. En Mac los elementos se añaden al último proyecto guardado, al principio, y el video se exporta a mano.
+- **Es un Mac:** con su sí, ejecuta `curl -fsSL https://motionstudio.willksoft.dev/instalar.sh | bash`. Es una beta y necesita un chip de Apple (M1 o posterior) y macOS 13 o posterior; si el script dice que no se puede, díselo y para ahí. En Mac los elementos se añaden al último proyecto guardado, al principio, y el video se exporta a mano.
 - **Es Linux o un celular:** no funciona ahí; díselo y para.
 - **Falta CapCut:** no lo instales tú; dale https://www.capcut.com/tools/desktop-video-editor y sigue cuando lo tenga.
 
