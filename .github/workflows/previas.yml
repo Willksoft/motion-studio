@@ -8,7 +8,7 @@ permissions: {contents: write}
 jobs:
   previas:
     runs-on: windows-latest
-    timeout-minutes: 45
+    timeout-minutes: 150
     strategy:
       fail-fast: false
       matrix: {parte: '${{ fromJson(inputs.partes) }}'}
