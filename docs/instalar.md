@@ -56,10 +56,10 @@ El mismo programa sirve de consola. Con `$m = "$env:LOCALAPPDATA\Programs\Motion
 
 | Comando | Qué hace |
 |---|---|
-| `& $m estado` | Dice la versión, si encuentra CapCut y si tienes Pro |
+| `& $m estado` | Dice la versión, si hay una nueva, si encuentra CapCut y si tienes Pro |
 | `& $m version` | Solo la versión |
 | `& $m buscar contador dinero` | Busca elementos por palabras, en español o inglés |
-| `& $m conectar` | Lo conecta a los programas con IA que tengas |
+| `& $m conectar` | Lo conecta a los programas con IA que tengas. `desconectar cursor` lo quita de uno |
 | `& $m activar tu@correo.com` | Manda el código de 6 números; repítelo con el código al final para activar Pro |
 | `& $m quitar` | Quita Pro de esta computadora |
 

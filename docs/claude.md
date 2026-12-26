@@ -12,6 +12,8 @@ Dile a Claude qué video quieres. Te pregunta lo que falte, te enseña una vista
 - «Hazme un flyer para mi concierto del sábado, en publicación y en historia»
 - «Anima este diseño de Photoshop»
 - «Ponle subtítulos a este video donde hablo y limpia la voz»
+- «Mira este video y hazme uno con ese ritmo, con mi marca»
+- «Cambia el precio del anuncio que hicimos ayer»
 
 Ayuda decirle el formato (vertical, horizontal o cuadrado), el texto exacto y dónde están tus fotos, videos y logo.
 

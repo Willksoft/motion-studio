@@ -11,7 +11,7 @@ Motion Studio convierte lo que la persona pide en capas de CapCut que después p
 
 Llama a `motion_studio_status`.
 
-- **Responde:** dice si CapCut está instalado, si hay Pro y qué elementos son gratis. Sigue en el paso 2.
+- **Responde:** dice si CapCut está instalado, si hay Pro y qué elementos son gratis. Sigue en el paso 2. Si trae `actualizar`, hay una versión nueva: dilo en una línea y, si quiere, que pulse **Ajustes**, **Actualizaciones**; o con su sí repite el comando de instalar, que conserva sus ajustes y su licencia.
 - **La herramienta no existe o falla:** mira si está `%LOCALAPPDATA%\Programs\Motion Studio\motion-studio-mcp.exe`.
   - **Está:** el conector no arrancó en esta sesión. Ejecuta `motion-studio-mcp.exe conectar`, que lo deja puesto en los programas con IA del equipo, y pide que abra una sesión nueva (en Claude Code vale `/reload-plugins --force`). Para no parar, usa la consola (abajo).
   - **No está:** pregunta si quiere instalarlo ahora. Explica que se descargan unos 160 MB desde GitHub, que se instala solo para su usuario, que el instalador aún no tiene firma digital y que se conecta a los programas con IA que tenga. Con su sí, ejecuta, con un límite de 10 minutos:
@@ -29,11 +29,12 @@ Llama a `motion_studio_status`.
 
 ```powershell
 $m = "$env:LOCALAPPDATA\Programs\Motion Studio\motion-studio-mcp.exe"
-& $m estado
+& $m estado                  # versión, CapCut, Pro y si hay actualización
 & $m buscar contador dinero    # nombres de elementos, en español o inglés
 & $m activar CORREO          # manda el código
 & $m activar CORREO CÓDIGO   # activa Pro
 & $m conectar                # lo pone en Claude, Cursor, VS Code, Codex, Gemini, Antigravity…
+& $m desconectar cursor      # lo quita de uno
 '{"action":"elements","query":"precio"}' | & $m accion
 ```
 
@@ -73,7 +74,12 @@ Si dice «hazlo tú», elige, cuenta en una línea qué elegiste y sigue. Nunca 
 | Saber qué sonido poner | `capcut_sounds` con la categoría, el elemento o la entrada del texto |
 | Un video corto hecho con la biblioteca | `capcut_elements_mix` |
 | Una plantilla de marca | `capcut_motion_template` (Pro). Para guardar o abrir un paquete propio, `capcut_motion_pack` |
-| Algo a medida o recrear un estilo | `capcut_motion_guide` entera, luego `capcut_motion_preview` y `capcut_motion_build` (Pro) |
+| Algo a medida | `capcut_motion_guide` entera, luego `capcut_motion_preview` y `capcut_motion_build` (Pro). Para ponerlo encima del video que tiene abierto, `capcut_motion_insert` en vez de `build` |
+| Recrear el estilo de un video que manda | `capcut_motion_analyze` con `file` (cortes, colores, ritmo y una hoja para verlo) → lo de arriba |
+| Cambiar un video que ya hiciste | `capcut_motion_spec` con `project` → ajustar → `preview` → `build` |
+| Música de fondo | `capcut_motion_music` enseña la galería por estilo; si trae la suya, `capcut_motion_beats` da los golpes para cortar encima. No compongas música con código |
+| Iconos, efectos y stickers que hay | `capcut_motion_library` |
+| El video ya exportado | `capcut_motion_render` (Windows): usa el ratón unos segundos, avisa antes. Si responde `done: false`, repite con `finish: true` |
 | Elegir y ajustar por su cuenta | `capcut_studio_open` |
 
 Si necesitas ver ejemplos de ritmo, subtítulos o montajes, lee https://raw.githubusercontent.com/Willksoft/motion-studio/main/docs/referencias.md y descarga las hojas de cuadros que enlaza: así ves los videos sin reproducirlos.
@@ -115,3 +121,5 @@ Lo añadido llega como un clip combinado: con doble clic se abre y dentro están
 - Al recrear un video de referencia, copia el ritmo y el tipo de movimiento, no la marca ni el contenido ajeno.
 - Los logos de aplicaciones sirven para mencionarlas, no para aparentar que avalan algo.
 - No digas que quedó bien sin haber mirado la vista previa o la exportación.
+- Si algo sale movido después de actualizarse CapCut, corre `capcut_motion_selftest` y cuéntale qué dio.
+- Si los subtítulos desde la voz fallan con un aviso de una biblioteca que falta, es una versión anterior a la 0.9.6: actualizar lo arregla.

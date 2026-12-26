@@ -22,6 +22,14 @@ Es normal al añadir un elemento: se cierra y se abre en unos 20 segundos para c
 
 Los textos, las fotos y los movimientos son editables. Algunos efectos, como el cristal, entran como imagen o video. Para cambiarlos, ajústalos en Motion Studio y añádelos otra vez.
 
+## Los subtítulos desde la voz no arrancan
+
+En algunas computadoras con Windows faltaban unas piezas de Microsoft. Desde la versión 0.9.6 van dentro del programa: actualízalo en **Ajustes**, **Actualizaciones**. La primera vez descarga el modelo de voz, unos 190 MB, y después funciona sin internet.
+
+## Cómo actualizar
+
+Abre **Ajustes**, **Actualizaciones**, o repite el comando con el que lo instalaste. Se conservan tus ajustes, tus elementos guardados y tu licencia.
+
 ## No puedo activar Pro
 
 - Usa el mismo correo de la compra y mira en correo no deseado. El código vale 10 minutos.
