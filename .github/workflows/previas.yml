@@ -1,0 +1,39 @@
+# Dibuja las vistas previas del catálogo. El material llega cifrado y el resultado sale cifrado.
+name: Vistas previas
+on:
+  workflow_dispatch:
+    inputs:
+      partes: {description: 'Partes en que se reparte el trabajo', required: true, default: '[0]'}
+permissions: {contents: write}
+jobs:
+  previas:
+    runs-on: windows-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix: {parte: '${{ fromJson(inputs.partes) }}'}
+    defaults: {run: {shell: bash}}
+    env: {GH_TOKEN: '${{ github.token }}', PYTHONUTF8: '1'}
+    steps:
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.14'}
+      - name: Herramientas
+        run: |
+          python -m pip install -q numpy==2.5.5 pillow==13.0.0 scipy==1.18.1 pillow_heif psutil opencv-python-headless psd-tools fonttools pywin32 shapely==2.2.0 soundfile
+          choco install ffmpeg -y --no-progress >/dev/null; ffmpeg -version | head -1
+      - name: Material
+        env: {CLAVE: '${{ secrets.MATERIAL }}'}
+        run: |
+          mkdir obra; cd obra; gh release download material -p material.bin -R "$GITHUB_REPOSITORY"
+          openssl enc -d -aes-256-cbc -pbkdf2 -iter 300000 -md sha256 -in material.bin -out m.zip -pass env:CLAVE; python -m zipfile -e m.zip .; rm m.zip material.bin
+      - name: Dibujar
+        run: cd obra && python tools/nube_previas.py ${{ matrix.parte }} ${{ strategy.job-total }}
+      - name: Cerrar
+        if: always()
+        env: {CLAVE: '${{ secrets.MATERIAL }}'}
+        run: |
+          mkdir -p obra/sale; cd obra/sale; python -c "import glob,zipfile; z=zipfile.ZipFile('../s.zip','w'); [z.write(f) for f in glob.glob('*')]; z.close()"
+          openssl enc -aes-256-cbc -pbkdf2 -iter 300000 -md sha256 -salt -in ../s.zip -out ../../parte-${{ matrix.parte }}.bin -pass env:CLAVE
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: 'parte-${{ matrix.parte }}', path: 'parte-*.bin', retention-days: 1}

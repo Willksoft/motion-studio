@@ -50,6 +50,19 @@ Para otro programa que acepte conectores MCP, usa esta configuración con tu nom
 { "mcpServers": { "motion-studio": { "command": "C:\\Users\\TU_USUARIO\\AppData\\Local\\Programs\\Motion Studio\\motion-studio-mcp.exe" } } }
 ```
 
+## Comandos de la terminal
+
+El mismo programa sirve de consola. Con `$m = "$env:LOCALAPPDATA\Programs\Motion Studio\motion-studio-mcp.exe"`:
+
+| Comando | Qué hace |
+|---|---|
+| `& $m estado` | Dice la versión, si encuentra CapCut y si tienes Pro |
+| `& $m version` | Solo la versión |
+| `& $m buscar contador dinero` | Busca elementos por palabras, en español o inglés |
+| `& $m conectar` | Lo conecta a los programas con IA que tengas |
+| `& $m activar tu@correo.com` | Manda el código de 6 números; repítelo con el código al final para activar Pro |
+| `& $m quitar` | Quita Pro de esta computadora |
+
 ## Activar Pro
 
 1. En el programa, pulsa **Activar Pro**, arriba a la derecha, y luego **Comprar Pro**. Pagas en el navegador.
@@ -61,4 +74,4 @@ Pro vale para 2 computadoras.
 
 ## Qué trae la versión gratis
 
-305 elementos y sonidos, sin marca de agua: textos, transiciones, fondos, botones, cursores, contadores, gráficos, formas y animaciones, entre otros. Pro abre los 1.652, con las plantillas, los montajes y los videos a medida.
+324 elementos y sonidos, sin marca de agua: textos, transiciones, fondos, botones, cursores, contadores, gráficos, formas y animaciones, entre otros. Pro abre los 1.900, con las plantillas, los montajes y los videos a medida.

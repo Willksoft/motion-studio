@@ -1,7 +1,7 @@
 {
   "name": "motion-studio",
-  "version": "0.9.3",
-  "description": "Motion graphics editables para CapCut y Claude.",
+  "version": "0.9.4",
+  "description": "Motion graphics editables para CapCut, desde Claude, Cursor, Codex, Gemini y otros asistentes de IA.",
   "author": { "name": "Willksoft" },
   "homepage": "https://motionstudio.willksoft.dev",
   "repository": "https://github.com/Willksoft/motion-studio",

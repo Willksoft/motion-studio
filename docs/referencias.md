@@ -36,17 +36,16 @@ Ocho estilos seguidos, uno por segundo aproximadamente. Todos mezclan tamaños, 
 
 Reglas: pocas palabras a la vez, una sola palabra clave por frase, y el texto fuera de la cara. En `capcut_edit_recording`, la palabra clave se marca entre `*asteriscos*`.
 
-### Edición de una grabación
+### Lo que se le pide a la IA
 
-23 s, horizontal 16:9. [Video](https://motionstudio.willksoft.dev/v/edicion.mp4)
+20 s, horizontal 16:9. [Video](https://motionstudio.willksoft.dev/v/ia.mp4)
 
-![Cuadros de la edición de una grabación](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/hojas/edicion.jpg)
+![Cuadros de cuatro pedidos a la IA](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/hojas/ia.jpg)
 
-- **0 a 7,5 s:** la grabación original de 33 s, acelerada. En rojo, lo que sobra: pausas, una frase repetida y una muletilla.
-- **7,5 a 8,8 s:** los trozos buenos se juntan.
-- **8,8 s al final:** el resultado, de 14 s. Acercamientos alternos en los cortes, subtítulos `su_firma` y un `contador` cuando dice «tres horas».
-
-Se hace con `capcut_edit_recording`: `plan`, corregir, `preview` y `build`.
+- **0 a 6 s:** «Hazme un flyer para mi concierto del sábado». Sale `fm_estreno` en 4:5 y luego en 9:16 y 1:1.
+- **6 a 11 s:** un archivo de Photoshop se separa en capas y se anima (`capcut_flyer_psd` y `fl_psd`).
+- **11 a 15 s:** subtítulos para una grabación, con un `contador` cuando dice «tres horas».
+- **15 s al final:** tres clips verticales de una cafetería con subtítulos distintos.
 
 ### Rampas de velocidad
 
@@ -108,7 +107,7 @@ Los dos tutoriales siguen la misma forma: un paso numerado por escena, frase cor
 ![Miniaturas de Textos con su id](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/hojas/elementos-textos.jpg)
 
 - `minimal`: [Minimal](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/minimal.webp), gratis
-- `innova`: [Innovador](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/innova.webp), Pro
+- `innova`: [Innovador](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/innova.webp), gratis
 - `k_enfoca`: [Aparece desde el desenfoque](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/k_enfoca.webp), Pro
 - `tx_circulo`: [En círculo](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/tx_circulo.webp), Pro
 - `tx_n142`: [Mezcla 142](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/tx_n142.webp), Pro
@@ -123,11 +122,11 @@ Los dos tutoriales siguen la misma forma: un paso numerado por escena, frase cor
 - `su_mezcla`: [Palabra pequeña y frase gigante](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/su_mezcla.webp), Pro
 - `su_firma`: [Firma sobre la palabra](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/su_firma.webp), Pro
 - `su_impacto`: [Golpe a pantalla completa](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/su_impacto.webp), Pro
-- `su_marcador`: [Palabra marcada](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/su_marcador.webp), Pro
-- `su_apilada`: [Bloque apilado](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/su_apilada.webp), Pro
+- `su_marcador`: [Palabra marcada](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/su_marcador.webp), gratis
+- `su_apilada`: [Bloque apilado](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/su_apilada.webp), gratis
 - `su_tiras`: [Tiras de papel](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/su_tiras.webp), Pro
 - `su_letras`: [Letras que rebotan](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/su_letras.webp), Pro
-- `su_cursiva`: [Fina y cursiva](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/su_cursiva.webp), Pro
+- `su_cursiva`: [Fina y cursiva](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/su_cursiva.webp), gratis
 
 ### Carruseles
 
@@ -140,7 +139,46 @@ Los dos tutoriales siguen la misma forma: un paso numerado por escena, frase cor
 - `ca_pila`: [Pila en profundidad](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/ca_pila.webp), Pro
 - `polaroid`: [Polaroid](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/polaroid.webp), gratis
 - `pila`: [Pila que se reparte](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/pila.webp), gratis
-- `desliza`: [Deslizar con el dedo](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/desliza.webp), Pro
+- `desliza`: [Deslizar con el dedo](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/desliza.webp), gratis
+
+### Redes
+
+![Miniaturas de Redes con su id](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/hojas/elementos-redes.jpg)
+
+- `ps_ig_perfil`: [Perfil de Instagram](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/ps_ig_perfil.webp), Pro
+- `ps_ig_post`: [Publicación de Instagram](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/ps_ig_post.webp), gratis
+- `ps_tt_video`: [Video de TikTok (Para ti)](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/ps_tt_video.webp), gratis
+- `ps_yt_canal`: [Canal de YouTube](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/ps_yt_canal.webp), Pro
+- `ps_wa_estado`: [Estado de WhatsApp](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/ps_wa_estado.webp), Pro
+- `ps_x_post`: [Publicación de X](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/ps_x_post.webp), gratis
+- `ps_th_post`: [Publicación de Threads](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/ps_th_post.webp), Pro
+- `ps_ig_carrusel`: [Carrusel de Instagram](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/ps_ig_carrusel.webp), Pro
+
+### IA
+
+![Miniaturas de IA con su id](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/hojas/elementos-ia.jpg)
+
+- `ia_chatgpt`: [Chat con ChatGPT](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/ia_chatgpt.webp), gratis
+- `ia_claude`: [Chat con Claude](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/ia_claude.webp), Pro
+- `ia_gemini`: [Chat con Gemini](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/ia_gemini.webp), Pro
+- `ia_grok`: [Chat con Grok](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/ia_grok.webp), Pro
+- `ia_perplexity`: [Chat con Perplexity](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/ia_perplexity.webp), Pro
+- `ia_voz_chatgpt`: [Voz de ChatGPT](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/ia_voz_chatgpt.webp), Pro
+- `ia_terminal_claude`: [Claude Code en la terminal](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/ia_terminal_claude.webp), Pro
+- `ia_editor`: [Editor de código con agente](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/ia_editor.webp), Pro
+
+### Música
+
+![Miniaturas de Música con su id](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/hojas/elementos-música.jpg)
+
+- `ps_sp_ahora`: [Reproductor de Spotify](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/ps_sp_ahora.webp), gratis
+- `mu_am_letra`: [Letra en Apple Music](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/mu_am_letra.webp), Pro
+- `mu_yt_ahora`: [Reproductor de YouTube Music](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/mu_yt_ahora.webp), Pro
+- `mu_sp_inicio`: [Inicio de Spotify](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/mu_sp_inicio.webp), Pro
+- `mu_sc_ahora`: [Reproductor de SoundCloud](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/mu_sc_ahora.webp), Pro
+- `mu_sh_escucha`: [Shazam reconoce una canción](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/mu_sh_escucha.webp), Pro
+- `mu_td_ahora`: [Reproductor de Tidal](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/mu_td_ahora.webp), Pro
+- `mu_resumen`: [Tu año en música](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/mu_resumen.webp), Pro
 
 ### Interfaces
 
@@ -172,12 +210,12 @@ Los dos tutoriales siguen la misma forma: un paso numerado por escena, frase cor
 
 ![Miniaturas de Cristal con su id](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/hojas/elementos-cristal.jpg)
 
-- `g_boton`: [Botón de cristal](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/g_boton.webp), Pro
+- `g_boton`: [Botón de cristal](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/g_boton.webp), gratis
 - `g_interruptor`: [Interruptor de cristal](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/g_interruptor.webp), Pro
 - `g_clima`: [Reloj y clima](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/g_clima.webp), Pro
 - `g_volumen`: [Control deslizante](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/g_volumen.webp), Pro
-- `bd_aviso`: [Aviso de cristal](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/bd_aviso.webp), Pro
-- `o_cristal`: [Orbe de asistente](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/o_cristal.webp), Pro
+- `bd_aviso`: [Aviso de cristal](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/bd_aviso.webp), gratis
+- `o_cristal`: [Orbe de asistente](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/o_cristal.webp), gratis
 - `o_cara`: [Orbe con ojos](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/o_cara.webp), Pro
 - `o_voz`: [Orbe que escucha](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/o_voz.webp), Pro
 
@@ -186,7 +224,7 @@ Los dos tutoriales siguen la misma forma: un paso numerado por escena, frase cor
 ![Miniaturas de Datos con su id](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/hojas/elementos-datos.jpg)
 
 - `contador`: [Contador](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/contador.webp), gratis
-- `dona`: [Anillo de porcentaje](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/dona.webp), Pro
+- `dona`: [Anillo de porcentaje](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/dona.webp), gratis
 - `l_barras`: [Panel de luz con barras](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/l_barras.webp), Pro
 - `l_rejilla`: [Días que se encienden](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/l_rejilla.webp), Pro
 - `l_doble`: [Tarjeta doble de resultados](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/l_doble.webp), Pro
@@ -199,7 +237,7 @@ Los dos tutoriales siguen la misma forma: un paso numerado por escena, frase cor
 ![Miniaturas de Mapas con su id](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/hojas/elementos-mapas.jpg)
 
 - `mp_ruta`: [Ruta hasta tu casa](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/mp_ruta.webp), Pro
-- `mp_pin`: [Aquí estamos](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/mp_pin.webp), Pro
+- `mp_pin`: [Aquí estamos](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/mp_pin.webp), gratis
 - `mp_3d`: [Ciudad en perspectiva](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/mp_3d.webp), Pro
 - `mp_mundo`: [Conexiones por el mundo](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/mp_mundo.webp), Pro
 - `mp_sedes`: [Dónde estamos](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/mp_sedes.webp), Pro
@@ -209,11 +247,11 @@ Los dos tutoriales siguen la misma forma: un paso numerado por escena, frase cor
 
 ![Miniaturas de Fondos con su id](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/hojas/elementos-fondos.jpg)
 
-- `dg_11`: [11 Mango](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/dg_11.webp), Pro
+- `dg_11`: [11 Mango](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/dg_11.webp), gratis
 - `dg_21`: [21 Granada](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/dg_21.webp), Pro
 - `dg_41`: [41 Patriota](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/dg_41.webp), Pro
 - `dg_51`: [51 Turquesa](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/dg_51.webp), Pro
-- `fu_colina`: [Colina de luz](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/fu_colina.webp), Pro
+- `fu_colina`: [Colina de luz](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/fu_colina.webp), gratis
 - `fu_anillo`: [Arco encendido](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/fu_anillo.webp), Pro
 - `f_flechas`: [Pliegues en flecha](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/f_flechas.webp), Pro
 - `aurora`: [Aurora](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/aurora.webp), gratis
@@ -244,11 +282,11 @@ Los dos tutoriales siguen la misma forma: un paso numerado por escena, frase cor
 
 ![Miniaturas de Logos con su id](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/hojas/elementos-logos.jpg)
 
-- `l_dibuja`: [Se dibuja y destella](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/l_dibuja.webp), Pro
+- `l_dibuja`: [Se dibuja y destella](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/l_dibuja.webp), gratis
 - `l_rebota`: [Cae y bota](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/l_rebota.webp), gratis
 - `l_lado`: [Logo y nombre al lado](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/l_lado.webp), gratis
 - `l_neon`: [Se enciende en neón](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/l_neon.webp), Pro
-- `l_malla`: [Ficha de color](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/l_malla.webp), Pro
+- `l_malla`: [Ficha de color](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/l_malla.webp), gratis
 - `l_3d`: [Logo macizo 3D](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/l_3d.webp), Pro
 
 ### Flyers
@@ -256,7 +294,7 @@ Los dos tutoriales siguen la misma forma: un paso numerado por escena, frase cor
 ![Miniaturas de Flyers con su id](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/hojas/elementos-flyers.jpg)
 
 - `fl_concierto`: [Concierto de noche](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/fl_concierto.webp), Pro
-- `fl_oferta`: [Oferta con número gigante](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/fl_oferta.webp), Pro
+- `fl_oferta`: [Oferta con número gigante](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/fl_oferta.webp), gratis
 - `fl_comida`: [Plato del día](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/fl_comida.webp), Pro
 - `fl_casa`: [Casa en venta](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/fl_casa.webp), Pro
 - `fl_editorial`: [Portada de revista](https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/fl_editorial.webp), Pro

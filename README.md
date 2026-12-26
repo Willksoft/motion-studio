@@ -21,11 +21,11 @@ Pulsa cualquier video para verlo completo. El de arriba tiene música.
 <tr><td align="center"><a href="https://motionstudio.willksoft.dev/v/tutorial1.mp4"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/vistas/tutorial1.webp" alt="Tu primer texto animado" width="420"></a><br>Tu primer texto animado</td><td align="center"><a href="https://motionstudio.willksoft.dev/v/tutorial2.mp4"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/vistas/tutorial2.webp" alt="Un carrusel con tus fotos" width="420"></a><br>Un carrusel con tus fotos</td></tr>
 </table>
 
-### Edita tus grabaciones con Claude
+### Pídeselo a tu IA
 
-<p><a href="https://motionstudio.willksoft.dev/v/edicion.mp4"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/vistas/edicion.webp" alt="Una grabación de 33 segundos queda en 14" width="100%"></a></p>
+<p><a href="https://motionstudio.willksoft.dev/v/ia.mp4"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/vistas/ia.webp" alt="Un flyer en tres formatos, un diseño de Photoshop animado, subtítulos y un reel" width="100%"></a></p>
 
-Quita pausas, muletillas y frases repetidas, y limpia la voz. Con Pro, también pone subtítulos de reel y animaciones.
+Un flyer para tu evento, tu diseño de Photoshop en movimiento, subtítulos para tu grabación o un reel con tus fotos.
 
 ### Montajes
 
@@ -64,7 +64,7 @@ powershell -c "irm https://motionstudio.willksoft.dev/instalar.ps1 | iex"
 
 ## Gratis y Pro
 
-La versión gratis trae 305 elementos y sonidos. Pro incluye los 1.652, las plantillas y los videos a medida, en 2 computadoras: $49 una sola vez o $9.99 al mes. Hasta el 24 de enero de 2027, el plan mensual cuesta $4.99 y conservas ese precio mientras no canceles. [Ver precios](https://motionstudio.willksoft.dev/#precios)
+La versión gratis trae 324 elementos y sonidos. Pro incluye los 1.901, las plantillas y los videos a medida, en 2 computadoras: $49.99 una sola vez o $9.99 al mes. Hasta el 24 de enero de 2027, el plan mensual cuesta $4.99 y conservas ese precio mientras no canceles. [Ver precios](https://motionstudio.willksoft.dev/#precios)
 
 ## Pasos para el asistente (Claude, Cursor, Codex, Gemini…)
 
@@ -78,7 +78,7 @@ Si alguien te pasó este enlace para instalar Motion Studio:
 <!-- colecciones: lo escribe readme.py -->
 ## Muestras
 
-94 de los 1.652 elementos. Se pueden cambiar los textos, los colores, las fotos y los tiempos.
+118 de los 1.901 elementos. Se pueden cambiar los textos, los colores, las fotos y los tiempos.
 
 ### Textos
 
@@ -99,6 +99,27 @@ Si alguien te pasó este enlace para instalar Motion Studio:
 <table>
 <tr><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/carrusel3d.webp" alt="Carrusel 3D" width="210"><br>Carrusel 3D</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/ca_ruleta.webp" alt="Ruleta" width="210"><br>Ruleta</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/ca_abanico.webp" alt="Mano de cartas" width="210"><br>Mano de cartas</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/ca_anillo.webp" alt="Anillo 3D" width="210"><br>Anillo 3D</td></tr>
 <tr><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/ca_pila.webp" alt="Pila en profundidad" width="210"><br>Pila en profundidad</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/polaroid.webp" alt="Polaroid" width="210"><br>Polaroid</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/pila.webp" alt="Pila que se reparte" width="210"><br>Pila que se reparte</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/desliza.webp" alt="Deslizar con el dedo" width="210"><br>Deslizar con el dedo</td></tr>
+</table>
+
+### Redes
+
+<table>
+<tr><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/ps_ig_perfil.webp" alt="Perfil de Instagram" width="210"><br>Perfil de Instagram</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/ps_ig_post.webp" alt="Publicación de Instagram" width="210"><br>Publicación de Instagram</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/ps_tt_video.webp" alt="Video de TikTok (Para ti)" width="210"><br>Video de TikTok (Para ti)</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/ps_yt_canal.webp" alt="Canal de YouTube" width="210"><br>Canal de YouTube</td></tr>
+<tr><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/ps_wa_estado.webp" alt="Estado de WhatsApp" width="210"><br>Estado de WhatsApp</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/ps_x_post.webp" alt="Publicación de X" width="210"><br>Publicación de X</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/ps_th_post.webp" alt="Publicación de Threads" width="210"><br>Publicación de Threads</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/ps_ig_carrusel.webp" alt="Carrusel de Instagram" width="210"><br>Carrusel de Instagram</td></tr>
+</table>
+
+### IA
+
+<table>
+<tr><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/ia_chatgpt.webp" alt="Chat con ChatGPT" width="210"><br>Chat con ChatGPT</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/ia_claude.webp" alt="Chat con Claude" width="210"><br>Chat con Claude</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/ia_gemini.webp" alt="Chat con Gemini" width="210"><br>Chat con Gemini</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/ia_grok.webp" alt="Chat con Grok" width="210"><br>Chat con Grok</td></tr>
+<tr><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/ia_perplexity.webp" alt="Chat con Perplexity" width="210"><br>Chat con Perplexity</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/ia_voz_chatgpt.webp" alt="Voz de ChatGPT" width="210"><br>Voz de ChatGPT</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/ia_terminal_claude.webp" alt="Claude Code en la terminal" width="210"><br>Claude Code en la terminal</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/ia_editor.webp" alt="Editor de código con agente" width="210"><br>Editor de código con agente</td></tr>
+</table>
+
+### Música
+
+<table>
+<tr><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/ps_sp_ahora.webp" alt="Reproductor de Spotify" width="210"><br>Reproductor de Spotify</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/mu_am_letra.webp" alt="Letra en Apple Music" width="210"><br>Letra en Apple Music</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/mu_yt_ahora.webp" alt="Reproductor de YouTube Music" width="210"><br>Reproductor de YouTube Music</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/mu_sp_inicio.webp" alt="Inicio de Spotify" width="210"><br>Inicio de Spotify</td></tr>
+<tr><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/mu_sc_ahora.webp" alt="Reproductor de SoundCloud" width="210"><br>Reproductor de SoundCloud</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/mu_sh_escucha.webp" alt="Shazam reconoce una canción" width="210"><br>Shazam reconoce una canción</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/mu_td_ahora.webp" alt="Reproductor de Tidal" width="210"><br>Reproductor de Tidal</td><td align="center" width="25%"><img src="https://raw.githubusercontent.com/Willksoft/motion-studio/muestras/elementos/mu_resumen.webp" alt="Tu año en música" width="210"><br>Tu año en música</td></tr>
 </table>
 
 ### Interfaces

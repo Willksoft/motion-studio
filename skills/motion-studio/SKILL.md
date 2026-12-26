@@ -1,6 +1,6 @@
 ---
 name: motion-studio
-description: Crea motion graphics editables en CapCut de escritorio (Windows) con Motion Studio - textos animados, anuncios, reels, intros, subtítulos, lower thirds, carruseles, notificaciones, mapas, fondos, transiciones y plantillas. Úsala cuando pidan un video, animación, anuncio o elemento animado para CapCut, editar una grabación hablada (quitar pausas, muletillas y errores, poner subtítulos), cuando quieran instalar, activar o revisar Motion Studio, o cuando peguen el enlace de su repositorio. Creates editable motion graphics in CapCut desktop for Windows.
+description: Crea motion graphics editables en CapCut de escritorio (Windows) con Motion Studio - textos animados, anuncios, reels, intros, subtítulos, lower thirds, flyers, títulos con brillo, contadores, loaders, carruseles, notificaciones, pantallas de redes, chats con IA, apps de música, mapas, fondos, transiciones y plantillas. Úsala cuando pidan un video, animación, anuncio o elemento animado para CapCut, editar una grabación hablada (quitar pausas, muletillas y errores, poner subtítulos), cuando quieran instalar, activar o revisar Motion Studio, o cuando peguen el enlace de su repositorio. Creates editable motion graphics in CapCut desktop for Windows.
 ---
 
 # Motion Studio
@@ -30,6 +30,7 @@ Llama a `motion_studio_status`.
 ```powershell
 $m = "$env:LOCALAPPDATA\Programs\Motion Studio\motion-studio-mcp.exe"
 & $m estado
+& $m buscar contador dinero    # nombres de elementos, en español o inglés
 & $m activar CORREO          # manda el código
 & $m activar CORREO CÓDIGO   # activa Pro
 & $m conectar                # lo pone en Claude, Cursor, VS Code, Codex, Gemini, Antigravity…
@@ -54,23 +55,30 @@ Si dice «hazlo tú», elige, cuenta en una línea qué elegiste y sigue. Nunca 
 | Quiere | Herramientas |
 |---|---|
 | Un elemento en el video que ya tiene abierto | `capcut_elements` (con `sheet: true` para elegir por la vista) → `capcut_element_preview` → `capcut_element_add` |
+| Un flyer para un evento, una promoción o un estreno | `fl_*` y `fm_*` (Pro) con su foto y sus datos. Para cada formato repite la vista previa y el añadido con otro `size`: `[1080, 1350]` publicación, `[1080, 1920]` historia, `[1080, 1080]` cuadrado. Se recoloca solo; no lo estires |
+| Un título con brillo o luz | `br_*`: cada renglón tiene su texto y su tamaño (`z_*`) |
+| Un contador, una cifra que sube o una pantalla de carga | `cn_*` y `ld_*`: la cifra, el símbolo y los colores son campos |
+| Guardar un elemento con sus textos y colores para otra vez | `capcut_element_save` con `name` |
 | Editar un video donde alguien habla (quitar pausas y errores, subtítulos, animaciones) | `capcut_edit_recording`: `plan` → corregir → `preview` → `build` |
 | Que una frase suya se mueva | `capcut_element_add` con `tx_clic` (12 animaciones gratis) o `tx_clic_pro` (las 40): `texto` y `anima`; con `id` en `capcut_elements` ves los nombres |
 | Un título de reel de dos o tres renglones | `tt_*`: cada trozo tiene su texto, su color y su forma de llegar. Para una sola palabra, `pw_*` |
+| Una pantalla de Instagram, TikTok, WhatsApp, YouTube, X… (perfil, publicación, reel, directo) | `ps_*`: su foto, su usuario y sus cifras van en los campos. No uses la cuenta ni la cara de otra persona sin permiso |
+| Un chat con una IA (ChatGPT, Claude, Gemini, Grok…) en el teléfono, en la web o en la terminal | `ia_*`: escribe la pregunta y la respuesta; se teclean solas |
+| Su canción sonando (reproductor, letra, resumen del año, en el auto) | `mu_*` y `ps_sp_*`: título, artista, portada y letra suyos |
+| Acelerar, frenar o hacer ir y venir un video | `m_curva` (Pro): `video` y `curva`, con 15 formas hechas (`Rápido, lento, rápido`, `Ida y vuelta`, `Héroe`, `Bala`…). Para una propia, `{"k": [[tiempo, posición, pendiente], …]}`, todo de 0 a 1. En los montajes, el mismo campo la pone en cada toma |
 | Animar su logo | `li_*` con su archivo en `logo` (SVG o PNG transparente). Si solo tiene un JPG con fondo, pídele el PNG |
 | Subtítulos para un video ya editado, a la par de la voz | `capcut_captions` con `file` (escucha el video en su PC) o sin nada (toma los automáticos del proyecto abierto) → corregir con `text` → `capcut_element_preview` → `capcut_element_add` con lo que devuelve en `usa` |
 | Animar su flyer de Photoshop | `capcut_flyer_psd` (Pro): enseña las piezas numeradas; elige cómo entra cada una en `pieces` → vista previa → añadir, con el tamaño que devuelve |
 | Unir dos canciones o terminar una | `capcut_join_songs` (Pro): `info` → una forma con `test: true` para escuchar el cambio → sin `test` |
 | Saber qué sonido poner | `capcut_sounds` con la categoría, el elemento o la entrada del texto |
-| Usarlo en otro editor | `capcut_element_export` (Pro): guarda el elemento en un .mov sin fondo |
 | Un video corto hecho con la biblioteca | `capcut_elements_mix` |
-| Una plantilla de marca | `capcut_motion_template` (Pro) |
+| Una plantilla de marca | `capcut_motion_template` (Pro). Para guardar o abrir un paquete propio, `capcut_motion_pack` |
 | Algo a medida o recrear un estilo | `capcut_motion_guide` entera, luego `capcut_motion_preview` y `capcut_motion_build` (Pro) |
 | Elegir y ajustar por su cuenta | `capcut_studio_open` |
 
 Si necesitas ver ejemplos de ritmo, subtítulos o montajes, lee https://raw.githubusercontent.com/Willksoft/motion-studio/main/docs/referencias.md y descarga las hojas de cuadros que enlaza: así ves los videos sin reproducirlos.
 
-`capcut_elements` con `id` enseña los ajustes de un elemento. No inventes campos: el programa los rechaza y dice cuáles admite.
+`capcut_elements` con `query` busca por palabras sueltas, en español o inglés, y con `id` enseña los ajustes de un elemento. No inventes campos: el programa los rechaza y dice cuáles admite.
 
 ### Editar una grabación
 
@@ -96,8 +104,8 @@ Lo añadido llega como un clip combinado: con doble clic se abre y dentro están
 
 ## Gratis y Pro
 
-- Gratis trae 305 de los 1.652 elementos, repartidos por todas las categorías. `solo_en_pro` marca los que necesitan Pro.
-- Si pide algo de Pro y no lo tiene, dilo una vez, ofrece lo más parecido que sea gratis y da el enlace: https://motionstudio.willksoft.dev/#precios ($49 una sola vez o $9.99 al mes; hasta el 24 de enero de 2027, $4.99 al mes, que se conserva mientras no cancele). No insistas ni compres por la persona.
+- Gratis trae 324 de los 1.901 elementos, repartidos por todas las categorías. `solo_en_pro` marca los que necesitan Pro.
+- Si pide algo de Pro y no lo tiene, dilo una vez, ofrece lo más parecido que sea gratis y da el enlace: https://motionstudio.willksoft.dev/#precios ($49.99 una sola vez o $9.99 al mes; hasta el 24 de enero de 2027, $4.99 al mes, que se conserva mientras no cancele). No insistas ni compres por la persona.
 - Si ya compró, llama a `motion_studio_activate` con `email` (el correo de su compra). Le llega un código de 6 números: pídeselo y repite con `email` y `code`. No busques el código en su correo. También sirve su clave en `key` (`MOTION-…`). No repitas la clave ni el código en tus respuestas ni los guardes en archivos.
 
 ## Reglas
