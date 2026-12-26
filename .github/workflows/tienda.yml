@@ -14,7 +14,7 @@ jobs:
           gh release download material -p '*.msix' -D .; $m = (Get-ChildItem *.msix)[0].FullName; "paquete: $m $([int]((Get-Item $m).Length/1MB)) MB"
           $s = (Get-ChildItem 'C:\Program Files (x86)\Windows Kits\10\bin\10.*\x64\signtool.exe' | Sort-Object FullName)[-1].FullName
           $c = New-SelfSignedCertificate -Type Custom -Subject 'CN=4AD13AE7-8BAB-4B1B-88B2-B0C78F07814F' -KeyUsage DigitalSignature -CertStoreLocation Cert:\CurrentUser\My -TextExtension @('2.5.29.37={text}1.3.6.1.5.5.7.3.3', '2.5.29.19={text}')
-          Export-Certificate $c -FilePath c.cer | Out-Null; Import-Certificate c.cer -CertStoreLocation Cert:\LocalMachine\TrustedPeople | Out-Null
+          Export-Certificate -Cert $c -FilePath c.cer | Out-Null; Import-Certificate -FilePath c.cer -CertStoreLocation Cert:\LocalMachine\TrustedPeople | Out-Null
           & $s sign /fd SHA256 /sha1 $c.Thumbprint $m | Select-Object -Last 2
           Add-AppxPackage $m; $p = Get-AppxPackage *MotionStudio*; $p | Format-List Name, Version, PackageFamilyName, InstallLocation, SignatureKind
           if (-not $p) { exit 1 }
