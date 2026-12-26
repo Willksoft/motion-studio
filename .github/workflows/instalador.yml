@@ -1,0 +1,77 @@
+# Instala Motion Studio en un Windows recién hecho, como lo haría una persona, y comprueba que abre y que la terminal responde.
+name: Probar el instalador
+on:
+  workflow_dispatch:
+    inputs:
+      ficha: {description: 'version.json de prueba (vacío: la publicada)', required: false, default: ''}
+      rama: {description: 'Rama con instalar.ps1 (vacío: el de la web)', required: false, default: ''}
+permissions: {contents: read}
+jobs:
+  windows:
+    runs-on: windows-2025
+    timeout-minutes: 25
+    defaults: {run: {shell: powershell}}
+    steps:
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.13'}
+      - run: python -m pip install -q websocket-client
+      - name: Instalar con una línea
+        env: {FICHA: '${{ inputs.ficha }}', RAMA: '${{ inputs.rama }}'}
+        run: |
+          $u = 'https://motionstudio.willksoft.dev/instalar.ps1'
+          if ($env:RAMA) { $u = "https://raw.githubusercontent.com/$env:GITHUB_REPOSITORY/$env:RAMA/instalar.ps1" }
+          if ($env:FICHA) {
+            New-Item -ItemType Directory web | Out-Null; [IO.File]::WriteAllText("$PWD\web\version.json", $env:FICHA)
+            Start-Process python -ArgumentList '-m','http.server','8000','--bind','127.0.0.1','--directory','web' -WindowStyle Hidden; Start-Sleep 3
+            $env:MOTION_WEB = 'http://127.0.0.1:8000'
+          }
+          New-Item -ItemType Directory -Force "$env:USERPROFILE\.cursor" | Out-Null
+          $t = Get-Date; Invoke-RestMethod $u | Invoke-Expression
+          "tardó $([int]((Get-Date) - $t).TotalSeconds) s"
+      - name: Terminal
+        run: |
+          $d = "$env:LOCALAPPDATA\Programs\Motion Studio"; $m = "$d\motion-studio-mcp.exe"
+          (Get-Item "$d\Motion Studio.exe").VersionInfo.ProductVersion
+          "carpeta: $([int]((Get-ChildItem $d -Recurse | Measure-Object Length -Sum).Sum / 1MB)) MB"
+          foreach ($a in @('version'), @('estado'), @('buscar', 'contador', 'dinero')) { $s = (& $m @a) -join ' '; "$($a -join ' ') -> $($s.Substring(0, [Math]::Min(260, $s.Length)))" }
+          Get-Content "$env:USERPROFILE\.cursor\mcp.json" -ErrorAction SilentlyContinue
+          Get-ChildItem "$env:APPDATA\Microsoft\Windows\Start Menu\Programs" -Recurse -Filter *Motion* | ForEach-Object Name
+      - name: Ventana
+        run: |
+          $env:WEBVIEW2_ADDITIONAL_BROWSER_ARGUMENTS = '--remote-debugging-port=9333 --remote-allow-origins=*'
+          Start-Process "$env:LOCALAPPDATA\Programs\Motion Studio\Motion Studio.exe"
+          @'
+          import json, time, urllib.request, websocket, base64, sys
+          for _ in range(60):
+              try:
+                  p = [x for x in json.load(urllib.request.urlopen('http://127.0.0.1:9333/json', timeout=3)) if x['type'] == 'page'][0]
+                  w = websocket.create_connection(p['webSocketDebuggerUrl'], timeout=40); break
+              except Exception: time.sleep(2)
+          else: sys.exit('la ventana no abrió')
+          n = 0
+          def pide(m, **a):
+              global n; n += 1; w.send(json.dumps({'id': n, 'method': m, 'params': a}))
+              while True:
+                  r = json.loads(w.recv())
+                  if r.get('id') == n: return r['result']
+          mira = lambda s: pide('Runtime.evaluate', expression=s, awaitPromise=True, returnByValue=True)['result'].get('value')
+          for _ in range(40):
+              if mira("typeof D!='undefined' && !!D && !!D.elementos && document.querySelectorAll('#n button').length"): break
+              time.sleep(1)
+          time.sleep(3)
+          print('página', mira('location.pathname'), '| elementos', mira('D.elementos.length'), '| pro', mira('D.licencia.pro'))
+          print('miniaturas que fallan', mira("(async()=>{let m=0;for(const e of D.elementos){if(e.cat=='sonidos')continue;const i=new Image();i.src=quieta(e.id);try{await i.decode()}catch{m++}}return m})()"))
+          print('vista previa Pro desde la web', mira("(async()=>{const e=D.elementos.find(e=>e.cat!='sonidos'&&esPro(e)),v=document.createElement('video');v.muted=true;v.src=animada(e.id);return await new Promise(o=>{v.onloadeddata=()=>o('se ve '+v.videoWidth+'x'+v.videoHeight);v.onerror=()=>o('NO SE VE '+v.src);setTimeout(()=>o('tarda'),15000)})})()"))
+          print('texto', (mira('document.body.innerText') or '')[:300].replace('\n', ' | '))
+          open('ventana.png', 'wb').write(base64.b64decode(pide('Page.captureScreenshot', format='png')['data']))
+          if not mira('D.elementos.length'): sys.exit('sin elementos')
+          '@ | Set-Content mira.py -Encoding utf8
+          $env:PYTHONUTF8 = '1'; python mira.py; exit $LASTEXITCODE
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: ventana, path: ventana.png, retention-days: 1, if-no-files-found: ignore}
+      - name: Quitar
+        run: |
+          $d = "$env:LOCALAPPDATA\Programs\Motion Studio"
+          Start-Process "$d\unins000.exe" -ArgumentList '/VERYSILENT','/SUPPRESSMSGBOXES' -Wait; Start-Sleep 5
+          "queda algo: $(Test-Path "$d\Motion Studio.exe")"
