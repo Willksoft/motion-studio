@@ -12,9 +12,6 @@ jobs:
     timeout-minutes: 25
     defaults: {run: {shell: powershell}}
     steps:
-      - uses: actions/setup-python@v5
-        with: {python-version: '3.13'}
-      - run: python -m pip install -q websocket-client
       - name: Instalar con una línea
         env: {FICHA: '${{ inputs.ficha }}', RAMA: '${{ inputs.rama }}'}
         run: |
@@ -43,42 +40,12 @@ jobs:
           if (-not $v) { Invoke-WebRequest 'https://go.microsoft.com/fwlink/p/?LinkId=2124703' -OutFile wv.exe -UseBasicParsing; Start-Process .\wv.exe -ArgumentList '/silent','/install' -Wait; "puesto: $((Get-ItemProperty "HKLM:\SOFTWARE\WOW6432Node\$k", "HKCU:\Software\$k" -ErrorAction SilentlyContinue).pv)" }
       - name: Ventana
         run: |
-          $env:WEBVIEW2_ADDITIONAL_BROWSER_ARGUMENTS = '--remote-debugging-port=9333 --remote-allow-origins=*'
-          Start-Process "$env:LOCALAPPDATA\Programs\Motion Studio\Motion Studio.exe"
-          @'
-          import json, time, urllib.request, websocket, base64, sys
-          for _ in range(60):
-              try:
-                  p = [x for x in json.load(urllib.request.urlopen('http://127.0.0.1:9333/json', timeout=3)) if x['type'] == 'page'][0]
-                  w = websocket.create_connection(p['webSocketDebuggerUrl'], timeout=40); break
-              except Exception: time.sleep(2)
-          else: sys.exit('la ventana no abrió')
-          n = 0
-          def pide(m, **a):
-              global n; n += 1; w.send(json.dumps({'id': n, 'method': m, 'params': a}))
-              while True:
-                  r = json.loads(w.recv())
-                  if r.get('id') == n: return r['result']
-          mira = lambda s: pide('Runtime.evaluate', expression=s, awaitPromise=True, returnByValue=True)['result'].get('value')
-          for _ in range(40):
-              if mira("typeof D!='undefined' && !!D && !!D.elementos && document.querySelectorAll('#n button').length"): break
-              time.sleep(1)
-          time.sleep(3)
-          print('página', mira('location.pathname'), '| elementos', mira('D.elementos.length'), '| pro', mira('D.licencia.pro'))
-          print('miniaturas que fallan', mira("(async()=>{let m=0;for(const e of D.elementos){if(e.cat=='sonidos')continue;const i=new Image();i.src=quieta(e.id);try{await i.decode()}catch{m++}}return m})()"))
-          print('vista previa Pro desde la web', mira("(async()=>{const e=D.elementos.find(e=>e.cat!='sonidos'&&esPro(e)),v=document.createElement('video');v.muted=true;v.src=animada(e.id);return await new Promise(o=>{v.onloadeddata=()=>o('se ve '+v.videoWidth+'x'+v.videoHeight);v.onerror=()=>o('NO SE VE '+v.src);setTimeout(()=>o('tarda'),15000)})})()"))
-          print('texto', (mira('document.body.innerText') or '')[:300].replace('\n', ' | '))
-          open('ventana.png', 'wb').write(base64.b64decode(pide('Page.captureScreenshot', format='png')['data']))
-          if not mira('D.elementos.length'): sys.exit('sin elementos')
-          '@ | Set-Content mira.py -Encoding utf8
-          $env:PYTHONUTF8 = '1'; python mira.py; $c = $LASTEXITCODE
-          if ($c) {
-            Get-Process | Where-Object { $_.ProcessName -match 'Motion|webview' } | ForEach-Object { "$($_.Id) $($_.ProcessName) «$($_.MainWindowTitle)» $([int]($_.WorkingSet64/1MB)) MB" }
-            Get-CimInstance Win32_Process -Filter "name='msedgewebview2.exe'" | Select-Object -First 1 | ForEach-Object CommandLine
-            Add-Type -AssemblyName System.Windows.Forms, System.Drawing; $b = [Windows.Forms.SystemInformation]::VirtualScreen; $i = New-Object Drawing.Bitmap $b.Width, $b.Height
-            ([Drawing.Graphics]::FromImage($i)).CopyFromScreen(0, 0, 0, 0, $i.Size); $i.Save("$PWD\ventana.png")
-          }
-          exit $c
+          Start-Process "$env:LOCALAPPDATA\Programs\Motion Studio\Motion Studio.exe"; Start-Sleep 40
+          $p = Get-Process 'Motion Studio' -ErrorAction SilentlyContinue | Where-Object MainWindowTitle
+          Add-Type -AssemblyName System.Windows.Forms, System.Drawing; $b = [Windows.Forms.SystemInformation]::VirtualScreen; $i = New-Object Drawing.Bitmap $b.Width, $b.Height
+          ([Drawing.Graphics]::FromImage($i)).CopyFromScreen(0, 0, 0, 0, $i.Size); $i.Save("$PWD\ventana.png")
+          if (-not $p) { Write-Error 'la ventana no se abrió'; exit 1 }
+          "ventana abierta: $($p.MainWindowTitle)"
       - uses: actions/upload-artifact@v4
         if: always()
         with: {name: ventana, path: ventana.png, retention-days: 1, if-no-files-found: ignore}
