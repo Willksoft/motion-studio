@@ -35,7 +35,7 @@ En la anterior, pulsa **Pro** y luego **Quitar de esta computadora**. Si ya no l
 
 ## ¿Funciona sin internet?
 
-Sí. Pro funciona hasta 14 días sin conexión; después necesita comprobar la licencia.
+Sí, una vez instalado. Hace falta conexión la primera vez que usas un video de muestra, para ver en movimiento las miniaturas de Pro y para activar tu licencia. Pro funciona hasta 14 días sin conexión; después necesita comprobarla.
 
 ## ¿Qué pasa si cancelo?
 
