@@ -38,6 +38,13 @@ jobs:
           $OutputEncoding = New-Object Text.UTF8Encoding $false      # sin la marca BOM
           $s = '{"action": "element_preview", "id": "aviso"}' | & "$env:LOCALAPPDATA\Programs\Motion Studio\motion-studio-mcp.exe" accion; "aviso -> $s"
           if ("$s" -notmatch '"ok": true') { exit 1 }
+      - uses: actions/checkout@v4
+        with: {path: repo, sparse-checkout: .github/pruebas}
+      - name: Subtítulos en un Windows sin las bibliotecas de Visual C++
+        env: {GH_TOKEN: '${{ github.token }}'}
+        run: |
+          foreach ($n in 'msvcp140', 'vcruntime140', 'vcruntime140_1', 'vcomp140') { $f = "C:\Windows\System32\$n.dll"; if (Test-Path $f) { takeown /f $f /a | Out-Null; icacls $f /grant '*S-1-5-32-544:F' | Out-Null; Rename-Item $f "$n.fuera" }; "$n - queda $(Test-Path $f)" }
+          python -X utf8 repo/.github/pruebas/voz.py "$env:LOCALAPPDATA\Programs\Motion Studio\motion-studio-mcp.exe"
       - name: Visor web de Microsoft
         run: |
           $k = 'Microsoft\EdgeUpdate\Clients\{F3017226-FE2A-4295-8BDF-00C3A9A7E4C5}'
