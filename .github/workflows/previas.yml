@@ -19,7 +19,7 @@ jobs:
         with: {python-version: '3.14'}
       - name: Herramientas
         run: |
-          python -m pip install -q numpy==2.5.5 pillow==13.0.0 scipy==1.18.1 pillow_heif psutil opencv-python-headless psd-tools fonttools pywin32 shapely==2.2.0 soundfile
+          python -m pip install -q numpy==2.5.5 pillow==13.0.0 scipy==1.18.1 pillow_heif psutil opencv-python-headless psd-tools fonttools pywin32 shapely==2.2.0 soundfile playwright pywebview
           choco install ffmpeg -y --no-progress >/dev/null; ffmpeg -version | head -1
       - name: Material
         env: {CLAVE: '${{ secrets.MATERIAL }}'}
