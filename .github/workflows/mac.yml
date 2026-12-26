@@ -3,7 +3,7 @@ name: Motion Studio para Mac
 on:
   workflow_dispatch:
     inputs:
-      version: {description: 'Versión', required: true, default: '0.9.5'}
+      version: {description: 'Versión', required: true, default: '0.9.6'}
 permissions: {contents: write}
 jobs:
   mac:
